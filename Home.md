@@ -14,7 +14,7 @@ See the [Controls](Controls.md) for tips on usage, and check the [To Do](To Do.m
 - Go to the [UEVR Enhancements mod page](https://ficsit.app/mod/UEVREnhancements) and select "**:luc_arrow_big_down: Install**" latest version from the right of the page. This should open Satisfactory Mod Manager, install this mod, along with its dependencies. 
 - Download the UEVR tool from its [releases on github](https://github.com/praydog/UEVR/releases)
 - Unzip it to a folder somewhere, and create a shortcut to `UEVRInjector.exe`
-- Download this [Satisfactory profile for UEVR](UEVR/FactoryGame-Win64-Shipping.zip)
+- Download this [Satisfactory profile for UEVR](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGame-Win64-Shipping.zip)
 - Run `UEVRInjector.exe` and select "Import Config". Select the file `FactoryGame-Win64-Shipping.zip` file downloaded in the previous step
 - Now you're ready to go!
 
