@@ -7,4 +7,5 @@ If you have already installed the `UEVR Enhancements` mod for Satisfactory throu
 - *Do not* delete or replace the `Mods/SML` folder
 
 The folder structure should look like this:
-![[mod folder structure.png]]
+
+![](https://raw.githubusercontent.com/wiki/dortamur/satisfactory-uevr-enhancements/images/mod%20folder%20structure.png)
