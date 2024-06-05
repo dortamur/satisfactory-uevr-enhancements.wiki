@@ -25,4 +25,4 @@ See the [Controls](Controls.md) for tips on buttons, stick and gestures for usin
 If you already have the "UEVR Enhancements" mod installed, loading the Satisfactory Mod Manager app should give an option to upgrade to the latest version.
 Alternatively, you can download a [release zip from github](https://github.com/dortamur/satisfactory-uevr-enhancements/releases) and unzip it to your Satisfactory `/Mods/` folder, replacing the existing `UEVREnhancements` mod directory.
 
-Make sure to download and import the latest [Satisfactory profile for UEVR](UEVR/FactoryGame-Win64-Shipping.zip), as it may have config adjustments to suit changes to the mod.
+Make sure to download and import the latest [Satisfactory profile for UEVR](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGame-Win64-Shipping.zip), as it may have config adjustments to suit changes to the mod.
