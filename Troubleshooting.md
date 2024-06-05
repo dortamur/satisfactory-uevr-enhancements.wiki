@@ -1,5 +1,3 @@
-## Troubleshooting
-
 ### Windows Defender/Chrome/other virus scanner thinks UEVR is an evil virus!!1!
 The UEVR Tool is a very recent open source tool that injects code into your other apps. Injecting code is what viruses do to do bad things, but in this case UEVR needs to do this to enable VR in games like Satisfactory that don't otherwise support it.
 You may need to tell your virus scanner to ignore/trust UEVR so it doesn't panic and hide it away from you.
