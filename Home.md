@@ -27,7 +27,10 @@ This mod is in alpha state, and is functional for core Satisfactory gameplay ele
 
 ## Credits
 
-- Almine is working on his own VR prototype, and we have been sharing techniques and code. Check out his [Satisfactory VR Plugin](https://github.com/Almine2/SatisfactoryVRPlugins) project to see what he has been experimenting with.
-- Rafi has provided [custom icons](https://github.com/rccrossde/Satisfactory_VRicons) and concept mock-ups
-- Satisfactory Modding Community, and their [Modding Documentation](https://docs.ficsit.app/satisfactory-modding/) as well as their help on the [Satisfactory Modding Discord Server](https://discord.gg/xkVJ73E).
+- Almine for sharing UE5 and Satisfactory mod techniques and code, and working on his own [Satisfactory VR prototype](https://github.com/Almine2/SatisfactoryVRPlugins)
+- Rafi for providing [custom icons](https://github.com/rccrossde/Satisfactory_VRicons) and other UI design help
+- [Praydog](https://github.com/praydog) and his awesome [UEVR Tool](https://uevr.io/)
+- [Satisfactory Modding Community](https://discord.gg/xkVJ73E) for their help, and the [Modding Documentation](https://docs.ficsit.app/satisfactory-modding/)
+- [Flat2VR Community](https://discord.com/channels/747967102895390741/1062167971956531340) for their enthusiastic support and feedback.
 - [Coffee Stain Studios](https://www.coffeestainstudios.com/) for making such an awesome game
+- [Oculus Controller Icons](https://www.figma.com/community/file/1277443078935776593) by Felix Z
