@@ -1,9 +1,9 @@
 ## Setup Tips
 
-- For most setups, use "OpenXR" if it is available as an option.
-- **Quest** or similar headset using **Virtual Desktop**: Select "OpenXR" in the UEVR Tool before injecting it
-- **Quest** or **Rift** using **Oculus Link**: Select "OpenXR" in the UEVR Tool before injecting it
-- PC **Steam VR** headset: Select "OpenVR" in the UEVR Tool before injecting it
+- For most setups, use "OpenXR" in the UEVR Tool before injecting it if it is available for your headset
+- **Quest** or similar headset using **Virtual Desktop**: Select "OpenXR"
+- **Quest** or **Rift** using **Oculus Link**: Select "OpenXR"
+- PC **Steam VR** headset: Select "OpenVR"
 - VR is a *performance hog*. If your frame-rate is super-terrible, try:
   - Turn off "Global Illumination"!
   - Drop your VR render resolution down
