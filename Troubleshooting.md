@@ -48,4 +48,4 @@ Most actions are available either in the right wrist panel for context actions, 
 Many actions can also be done with the VR controllers - check the [[Controls]] page for how to use buttons, sticks and gestures.
 
 ### I have some other problem!
-If you have any other issue not covered here, or want to give some feedback, join the #sf-support (coming soon) channel on Discord and tell us there.
+If you have any other issue not covered here, or want to give some feedback, join the [#sf-support](https://discord.com/channels/747967102895390741/1247514744542335006) channel on Discord and tell us there.
