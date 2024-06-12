@@ -1,3 +1,18 @@
+## Setup Tips
+
+- For most setups, use "OpenXR" if it is available as an option.
+- **Quest** or similar headset using **Virtual Desktop**: Select "OpenXR" in the UEVR Tool before injecting it
+- **Quest** or **Rift** using **Oculus Link**: Select "OpenXR" in the UEVR Tool before injecting it
+- PC **Steam VR** headset: Select "OpenVR" in the UEVR Tool before injecting it
+- VR is a *performance hog*. If your frame-rate is super-terrible, try:
+  - Turn off "Global Illumination"!
+  - Drop your VR render resolution down
+  - Drop your DLSS down to "Performance" (for NVIDIA cards)
+  - Check you're using the right one out of OpenVR/OpenXR
+- ...let me know what works best for your setup!
+
+## Troubleshooting FAQs
+
 ### Windows Defender/Chrome/other virus scanner thinks UEVR is an evil virus!!1!
 The UEVR Tool is a very recent open source tool that injects code into your other apps. Injecting code is what viruses do to do bad things, but in this case UEVR needs to do this to enable VR in games like Satisfactory that don't otherwise support it.
 You may need to tell your virus scanner to ignore/trust UEVR so it doesn't panic and hide it away from you.
