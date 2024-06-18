@@ -43,6 +43,9 @@ This can happen when the Satisfactory game window doesn't have focus. Did you Al
 *...adds "Snap Turn Option" to the To Do list...*
 Sorry. You can physically turn as an alternate turn option - swivel chairs and wireless headsets are good for this!
 
+### The controller buttons/sticks are doing different things than what is shown under the [[Controls]] page!
+Have you tried custom controller bindings before trying the mod? Check the file `%LocalAppData%\FactoryGame\Saved\Config\Windows\GameUserSettings.ini` and make sure there are *no* `mPlayerMappedKeys` entries in there for `Gamepad` keys, as they will clash with the mod control bindings.
+
 ### How do I do (snapping, rotate, other...)?
 Most actions are available either in the right wrist panel for context actions, or the left wrist panel for information, equipment and quick-building.
 Many actions can also be done with the VR controllers - check the [[Controls]] page for how to use buttons, sticks and gestures.
