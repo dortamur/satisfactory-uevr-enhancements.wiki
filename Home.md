@@ -13,17 +13,7 @@ This mod is in alpha state, and is functional for core Satisfactory gameplay ele
 - [Controls](Controls)
 - [Troubleshooting](Troubleshooting)
 
-## VR Headset Tips
-
-- **Quest** or similar headset using **Virtual Desktop**: Select "OpenXR" in the UEVR Tool before injecting it
-- **Quest** or **Rift** using **Oculus Link**: Select "OpenXR" in the UEVR Tool before injecting it
-- PC **Steam VR** headset: Select "OpenVR" in the UEVR Tool before injecting it
-- VR is a *performance hog*. If your frame-rate is super-terrible, try:
-	- Turn off "Global Illumination"!
-	- Dropping your VR render resolution down
-	- Drop your DLSS down to "Performance" (for NVIDIA cards)
-	- Check you're using the right one out of OpenVR/OpenXR
-- ...let me know what works best for your setup!
+If you enjoy this mod or my other content, please consider donating to my [completely optional tip jar](https://ko-fi.com/dortamur).
 
 ## Credits
 
