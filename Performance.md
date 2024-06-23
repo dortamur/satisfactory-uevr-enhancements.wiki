@@ -7,15 +7,17 @@ For the table below, "Game Size" is a rough estimate of how complex your game sa
 
 Global Illumination is *off* unless mentioned in the Notes. Render resolution is *per eye*. Graphics is using *DirectX 12* unless otherwise specified.
 
-| Contributor | Headset       | Connection / Runtime         | CPU / GPU                 | Graphics / Scaling  | Game Size | Render Res, | FPS | Notes                 |
-| ----------- | ------------- | ---------------------------- | ------------------------- | ------------------- | --------- | ----------- | --- | --------------------- |
-| Dortamur    | Quest 3       | Virtual Desktop <br/> OpenXR | i7-13700KF <br/> RTX 2080 | High<br/>DLSS Perf  | Small     | 2016 x 2112 | ~70 |                       |
-| Dortamur    | Quest 3       | Virtual Desktop <br/> OpenXR | i7-13700KF <br/> RTX 2080 | High<br/>DLSS Perf  | Large     | 2016 x 2112 | ~40 |                       |
-| Dortamur    | Quest 3       | SteamLink       <br/> OpenVR | i7-13700KF <br/> RTX 2080 | High<br/>DLSS Perf  | Large     |             |     |                       |
-| Dortamur    | Rift S        | Wired/Oculus    <br/> OpenVR | i7-13700KF <br/> RTX 2080 | High<br/>DLSS Perf  | Large     |             |     |                       |
-| KroyVR      | Index         | Wired           <br/> OpenVR | 5950x      <br/> RTX 4090 | High<br/>DLSS Perf  | Small     | 2016 x 2240 | ~90 | Multiplayer (as host) |
-| xmccaryx    | Pimax Crystal | Wired<br>OpenXR              | 7800x3D<br>RTX 4090       | Low-Med<br>**none** | Small     | 4312x5102   | ~55 |                       |
-| xmccaryx    | Quest Pro     | Wired/Oculus<br>OpenXR       | i9-12900k<br>RTX 3080     | Low-Med<br>**none** | Small     | 2832x2896   | ~72 |                       |
+| Contributor | Headset       | Connection / Runtime         | CPU / GPU                          | Graphics / Scaling  | Game Size | Render Res, | FPS | Notes                 |
+| ----------- | ------------- | ---------------------------- | ---------------------------------- | ------------------- | --------- | ----------- | --- | --------------------- |
+| Dortamur    | Quest 3       | Virtual Desktop <br/> OpenXR | i7-13700KF <br/> RTX 2080          | High<br/>DLSS Perf  | Small     | 2016 x 2112 | ~70 |                       |
+| Dortamur    | Quest 3       | Virtual Desktop <br/> OpenXR | i7-13700KF <br/> RTX 2080          | High<br/>DLSS Perf  | Large     | 2016 x 2112 | ~40 |                       |
+| Dortamur    | Quest 3       | Virtual Desktop <br/> OpenXR | i9-14900HX <br/> RTX 4070 *Laptop* | Med<br/>DLSS Perf   | Small     | 2016 x 2112 | ~90 |                       |
+| Dortamur    | Quest 3       | Virtual Desktop <br/> OpenXR | i9-14900HX <br/> RTX 4070 *Laptop* | Med<br/>DLSS Perf   | Large     | 2016 x 2112 | ~65 |                       |
+| Dortamur    | Quest 3       | SteamLink       <br/> OpenVR | i7-13700KF <br/> RTX 2080          | High<br/>DLSS Perf  | Large     |             |     |                       |
+| Dortamur    | Rift S        | Wired/Oculus    <br/> OpenVR | i7-13700KF <br/> RTX 2080          | High<br/>DLSS Perf  | Large     |             |     |                       |
+| KroyVR      | Index         | Wired           <br/> OpenVR | 5950x      <br/> RTX 4090          | High<br/>DLSS Perf  | Small     | 2016 x 2240 | ~90 | Multiplayer (as host) |
+| xmccaryx    | Pimax Crystal | Wired<br>OpenXR              | 7800x3D<br>RTX 4090                | Low-Med<br>**none** | Small     | 4312x5102   | ~55 |                       |
+| xmccaryx    | Quest Pro     | Wired/Oculus<br>OpenXR       | i9-12900k<br>RTX 3080              | Low-Med<br>**none** | Small     | 2832x2896   | ~72 |                       |
 
 ## Game Engine Settings
 

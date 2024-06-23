@@ -97,6 +97,25 @@ Note: The current implementation is not a complete mouse replacement, and someti
 - Right Controller Trigger
 	- Select highlighted item
 
+## Driving
+
+- Left Controller Buttons:
+	- X: Horn
+	- Y: Headlights
+- Right Controller Buttons:
+	- A: Dock
+	- B: Camera Toggle
+- Left Controller Trigger
+	- Brake
+- Left Controller Grip
+	- Handbrake
+- Right Controller Trigger
+	- Accelerate
+- Right Controller Grip
+	- Exit Vehicle
+- Right Controller Stick:
+	- Click: Driving Menu
+
 ## Default Satisfactory UI
 
 - Left Controller stick
