@@ -23,8 +23,9 @@ Did you set up UEVR, and "Inject" it into `FactoryGame-Win64-Shipping`? If so an
 ### Wait - I can use UEVR for other games?
 Well, yes - it's the "Unreal Engine Virtual Reality Tool". There's a lot of info about how to best configure it and how well it works for other games on the [Flat2VR Discord](https://flat2vr.com/). But the factory must grow...
 
-### Ok, I'm in VR but I can't aim straight and I can't build stuff!
-It sounds like you didn't import the provided [Satisfactory profile for UEVR](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGame-Win64-Shipping.zip), or have reset the settings.
+### Ok, I'm in VR but I can't aim straight and I can't build stuff/controllers don't work!
+Before you inject UEVR, there will be a message up the top-left saying "Ready for UEVR Injection..." if the mod is installed correctly.
+If the mod is working, but controls aren't working, you most likely didn't import the provided [Satisfactory profile for UEVR](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGame-Win64-Shipping.zip), or have reset the settings.
 
 ### The in-game screens move about when I move my right controller!
 UEVR does some magic hacks to work, and one of the side-effects is to be able to "aim" with your controller, it tricks the game into thinking the game camera is there - which affects where the screen-space UI ends up. That is - Yes, we know about it, No, we don't have a fix right now.
