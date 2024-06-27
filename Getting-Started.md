@@ -17,7 +17,7 @@ See the [Controls](Controls.md) for tips on buttons, stick and gestures for usin
 
 ## Starting Satisfactory with UEVR
 
-- Run Satisfactory, and load into your game
+- Run Satisfactory, and load into your saved game (or start a new game). You should see "Ready for UEVR Injection..." up the top-left if the mod is installed correctly.
 - Make sure your VR headset is connected and ready
 - Run the UEVR tool, select `FactoryGame-Win64-Shipping` from the Inject menu, and inject into the game
 
