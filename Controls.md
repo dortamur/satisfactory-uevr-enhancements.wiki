@@ -26,89 +26,94 @@ Note: The current implementation is not a complete mouse replacement, and someti
 
 ## Default Controls
 
+These controls are the defaults, and are used when not in a different mode (building, driving, hypertube, etc...). In other modes, if there is no change to a control, these defaults may still apply. eg; you can move while building.
+
 |                                      |                                                                           |                                                 |
 | ------------------------------------ | ------------------------------------------------------------------------- | ----------------------------------------------- |
-| Left Stick                           | ![LS](images/controller-buttons/joystick-left-2d-vertical.png)            | Move forward/backward                           |
-|                                      | ![LS](images/controller-buttons/joystick-left-2d-horizontal.png)          | Strafe left/right                               |
-| Left Stick Click                     | ![LS](images/controller-buttons/joystick-left-pressed.png)                | Toggle sprint (while moving)                    |
-|                                      | ![LS](images/controller-buttons/joystick-left-pressed.png)                | Ping (while still)                              |
-| Left Trigger                         | ![LT](images/controller-buttons/trigger-left.png)                         | Jump/Up                                         |
-| Left Grip                            | ![LG](images/controller-buttons/grip-left.png)                            | Crouch/Down                                     |
+| Left Stick                           | ![up/down](images/controller-buttons/joystick-left-2d-vertical.png)       | Move forward/backward                           |
+|                                      | ![left/right](images/controller-buttons/joystick-left-2d-horizontal.png)  | Strafe left/right                               |
+| Left Stick Click                     | ![click](images/controller-buttons/joystick-left-pressed.png)             | Toggle sprint (while moving)                    |
+|                                      | ![click](images/controller-buttons/joystick-left-pressed.png)             | Ping (while still)                              |
+| Left Trigger                         | ![press](images/controller-buttons/trigger-left.png)                      | Jump/Up                                         |
+| Left Grip                            | ![press](images/controller-buttons/grip-left.png)                         | Crouch/Down                                     |
 | Left Buttons                         | ![X](images/controller-buttons/button-x.png)                              | Holster equipment                               |
 |                                      | ![Y](images/controller-buttons/button-y.png)                              | Flashlight                                      |
 | Right Stick                          | ![left/right](images/controller-buttons/joystick-right-2d-horizontal.png) | Turn left/right                                 |
 |                                      | ![up](images/controller-buttons/joystick-right-2d-up.png)                 | Right wrist menu select                         |
 |                                      | ![down](images/controller-buttons/joystick-right-2d-down.png)             | Reload/Ammo select - proposed (not implemented) |
-| Right Trigger                        | ![RT](images/controller-buttons/trigger-right.png)                        | Use equipment                                   |
-| Right Grip                           | ![RG](images/controller-buttons/grip-right.png)                           | Interact                                        |
+| Right Trigger                        | ![press](images/controller-buttons/trigger-right.png)                     | Use equipment                                   |
+| Right Grip                           | ![press](images/controller-buttons/grip-right.png)                        | Interact                                        |
 | Right Stick Click                    | ![click](images/controller-buttons/joystick-right-pressed.png)            | Sample building                                 |
 | Right Buttons                        | ![A](images/controller-buttons/button-a.png)                              | Secondary fire                                  |
 |                                      | ![B](images/controller-buttons/button-b.png)                              | Cycle through equipment                         |
 | &nbsp;                               |                                                                           |                                                 |
 | **Right Wrist Menu Stick-Selection** |                                                                           |                                                 |
 | Right Stick Up                       | ![up](images/controller-buttons/joystick-right-2d-up.png)                 | Begin right wrist menu select                   |
-| Right Stick Left/Right               | ![up](images/controller-buttons/joystick-right-up-side.png)               | Highlight menu item                             |
-| Right Trigger                        | ![RT](images/controller-buttons/trigger-right.png)                        | Select highlighted menu item                    |
+| Right Stick Left/Right               | ![up/left/right](images/controller-buttons/joystick-right-up-side.png)    | Highlight menu item                             |
+| Right Trigger                        | ![press](images/controller-buttons/trigger-right.png)                     | Select highlighted menu item                    |
 
 ## Building
 
-| Building           |                                                                |                                                 |
-| ------------------ | -------------------------------------------------------------- | ----------------------------------------------- |
-| Right Trigger      | ![RT](images/controller-buttons/trigger-right.png)             | Build item                                      |
-| Right Grip         | ![RG](images/controller-buttons/grip-right.png)                | Cancel build action                             |
-| Right Stick Click  | ![click](images/controller-buttons/joystick-right-pressed.png) | Sample building                                 |
-| Right Stick        | ![down](images/controller-buttons/joystick-right-2d-down.png)  | Rotate/adjust build item (down then left/right) |
-| Right Buttons      | ![A](images/controller-buttons/button-a.png)                   | Cycle build mode                                |
-|                    | ![B](images/controller-buttons/button-b.png)                   | Cycle build parts                               |
-| Left Buttons       | ![hold X](images/controller-buttons/button-x-pressed.png)      | Snap to grid (hold)                             |
-|                    | ![Y](images/controller-buttons/button-y.png)                   | Hologram lock                                   |
-| &nbsp;             |                                                                |                                                 |
-| **Nudge Mode**     |                                                                |                                                 |
-| Right Stick        | ![down](images/controller-buttons/joystick-right-4d.png)       | Nudge build part                                |
-| Right Trigger      | ![RT](images/controller-buttons/trigger-right.png)             | Build item                                      |
-| Right Grip         | ![RG](images/controller-buttons/grip-right.png)                | Unlock hologram                                 |
-| &nbsp;             |                                                                |                                                 |
-| **Dismantle Mode** |                                                                |                                                 |
-| Right Trigger      | ![RT](images/controller-buttons/trigger-right-pressed.png)     | Dismantle selected item(s) (hold)               |
-| Right Grip         | ![RG](images/controller-buttons/grip-right.png)                | Cancel dismantle                                |
-| Right Buttons      | ![A](images/controller-buttons/button-a.png)                   | Cycle dismantle mode                            |
-| Left Buttons       | ![hold X](images/controller-buttons/button-x.png)              | Filter                                          |
-|                    | ![Y](images/controller-buttons/button-y.png)                   | Multi-select                                    |
-| &nbsp;             |                                                                |                                                 |
-| **Paint Mode**     |                                                                |                                                 |
-| Right Trigger      | ![RT](images/controller-buttons/trigger-right.png)             | Paint material/colour/decal                     |
-| Right Grip         | ![RG](images/controller-buttons/grip-right.png)                | Cancel paint mode                               |
-| Right Buttons      | ![A](images/controller-buttons/button-a.png)                   | Cycle paint mode                                |
-|                    | ![B](images/controller-buttons/button-b.png)                   | Cycle paint material/colour/decal               |
-| Left Buttons       | ![hold X](images/controller-buttons/button-x.png)              | Filter                                          |
+These controls are for when you are using the build gun to build, nudge, dismantle or paint.
+
+| Building           |                                                                        |                                                 |
+| ------------------ | ---------------------------------------------------------------------- | ----------------------------------------------- |
+| Right Trigger      | ![press](images/controller-buttons/trigger-right.png)                  | Build item                                      |
+| Right Grip         | ![press](images/controller-buttons/grip-right.png)                     | Cancel build action                             |
+| Right Stick Click  | ![click](images/controller-buttons/joystick-right-pressed.png)         | Sample building                                 |
+| Right Stick Down   | ![down](images/controller-buttons/joystick-right-2d-down.png)          | Rotate/adjust build item (down then left/right) |
+| Right Buttons      | ![A](images/controller-buttons/button-a.png)                           | Cycle build mode                                |
+|                    | ![B](images/controller-buttons/button-b.png)                           | Cycle build parts                               |
+| Left Buttons       | ![hold X](images/controller-buttons/button-x-pressed.png)              | Snap to grid (hold)                             |
+|                    | ![Y](images/controller-buttons/button-y.png)                           | Hologram lock                                   |
+| &nbsp;             |                                                                        |                                                 |
+| **Nudge Mode**     |                                                                        |                                                 |
+| Right Stick        | ![up/down/left/right](images/controller-buttons/joystick-right-4d.png) | Nudge build part                                |
+| Right Trigger      | ![press](images/controller-buttons/trigger-right.png)                  | Build item                                      |
+| Right Grip         | ![press](images/controller-buttons/grip-right.png)                     | Unlock hologram                                 |
+| &nbsp;             |                                                                        |                                                 |
+| **Dismantle Mode** |                                                                        |                                                 |
+| Right Trigger      | ![hold](images/controller-buttons/trigger-right-pressed.png)           | Dismantle selected item(s) (hold)               |
+| Right Grip         | ![press](images/controller-buttons/grip-right.png)                     | Cancel dismantle                                |
+| Right Buttons      | ![A](images/controller-buttons/button-a.png)                           | Cycle dismantle mode                            |
+| Left Buttons       | ![hold X](images/controller-buttons/button-x.png)                      | Filter                                          |
+|                    | ![Y](images/controller-buttons/button-y.png)                           | Multi-select                                    |
+| &nbsp;             |                                                                        |                                                 |
+| **Paint Mode**     |                                                                        |                                                 |
+| Right Trigger      | ![press](images/controller-buttons/trigger-right.png)                  | Paint material/colour/decal                     |
+| Right Grip         | ![press](images/controller-buttons/grip-right.png)                     | Cancel paint mode                               |
+| Right Buttons      | ![A](images/controller-buttons/button-a.png)                           | Cycle paint mode                                |
+|                    | ![B](images/controller-buttons/button-b.png)                           | Cycle paint material/colour/decal               |
+| Left Buttons       | ![hold X](images/controller-buttons/button-x.png)                      | Filter                                          |
 ## Vehicles
 
-|                   |                                                                  |                          |
-| ----------------- | ---------------------------------------------------------------- | ------------------------ |
-| Left Stick        | ![LS](images/controller-buttons/joystick-left-2d-horizontal.png) | Steering/Change points   |
-| Left Buttons      | ![X](images/controller-buttons/button-x.png)                     | Horn                     |
-|                   | ![Y](images/controller-buttons/button-y.png)                     | Headlights               |
-| Right Buttons     | ![A](images/controller-buttons/button-a.png)                     | Dock                     |
-|                   | ![B](images/controller-buttons/button-b.png)                     | Camera Toggle            |
-| Left Trigger      | ![LT](images/controller-buttons/trigger-left.png)                | Brake                    |
-| Left Grip         | ![LG](images/controller-buttons/grip-left.png)                   | Handbrake                |
-| Right Trigger     | ![RT](images/controller-buttons/trigger-right.png)               | Accelerate               |
-| Right Grip        | ![RG](images/controller-buttons/grip-right.png)                  | Exit Vehicle             |
-| Right Stick Click | ![RSC](images/controller-buttons/joystick-right-pressed.png)     | Driving menu/Trains menu |
+These controls apply to most vehicles, including drivable vehicles and trains. 
 
+|                   |                                                                          |                          |
+| ----------------- | ------------------------------------------------------------------------ | ------------------------ |
+| Left Stick        | ![left/right](images/controller-buttons/joystick-left-2d-horizontal.png) | Steering/Change points   |
+| Left Buttons      | ![X](images/controller-buttons/button-x.png)                             | Horn                     |
+|                   | ![Y](images/controller-buttons/button-y.png)                             | Headlights               |
+| Right Buttons     | ![A](images/controller-buttons/button-a.png)                             | Dock                     |
+|                   | ![B](images/controller-buttons/button-b.png)                             | Camera Toggle            |
+| Left Trigger      | ![press](images/controller-buttons/trigger-left.png)                     | Brake                    |
+| Left Grip         | ![press](images/controller-buttons/grip-left.png)                        | Handbrake                |
+| Right Trigger     | ![press](images/controller-buttons/trigger-right.png)                    | Accelerate               |
+| Right Grip        | ![press](images/controller-buttons/grip-right.png)                       | Exit Vehicle             |
+| Right Stick Click | ![click](images/controller-buttons/joystick-right-pressed.png)           | Driving menu/Trains menu |
 
 ## Default Satisfactory UI
 
-For interacting with the default Satisfactory "flat" interfaces.
+These controls are for interacting with the default Satisfactory "flat-screen" interfaces.
 Note: These can be temperamental. If it's not working, close and reopen and try again. Try Right Button ![A](images/controller-buttons/button-a.png) if Left Trigger ![LT](images/controller-buttons/trigger-left.png) doesn't work.
 
-|                 |                                                   |                                                                       |
-| --------------- | ------------------------------------------------- | --------------------------------------------------------------------- |
-| Left Controller |                                                   | Emulated mouse aiming                                                 |
-| Left Trigger    | ![LT](images/controller-buttons/trigger-left.png) | Emulated mouse left-click                                             |
-| Left Grip       | ![LG](images/controller-buttons/grip-left.png)    | Emulated mouse right-click                                            |
-| Left Buttons    | ![X](images/controller-buttons/button-x.png)      | Scroll down                                                           |
-|                 | ![Y](images/controller-buttons/button-y.png)      | Scroll up                                                             |
-| Right Buttons   | ![A](images/controller-buttons/button-a.png)      | Alternate "click" that sometimes works better than left trigger 🤷‍♂️ |
-| Right Grip      | ![RG](images/controller-buttons/grip-right.png)   | Close UI screen                                                       |
+|                 |                                                      |                                                                       |
+| --------------- | ---------------------------------------------------- | --------------------------------------------------------------------- |
+| Left Controller |                                                      | Emulated mouse aiming                                                 |
+| Left Trigger    | ![press](images/controller-buttons/trigger-left.png) | Emulated mouse left-click                                             |
+| Left Grip       | ![press](images/controller-buttons/grip-left.png)    | Emulated mouse right-click                                            |
+| Left Buttons    | ![X](images/controller-buttons/button-x.png)         | Scroll down                                                           |
+|                 | ![Y](images/controller-buttons/button-y.png)         | Scroll up                                                             |
+| Right Buttons   | ![A](images/controller-buttons/button-a.png)         | Alternate "click" that sometimes works better than left trigger 🤷‍♂️ |
+| Right Grip      | ![press](images/controller-buttons/grip-right.png)   | Close UI screen                                                       |
 
