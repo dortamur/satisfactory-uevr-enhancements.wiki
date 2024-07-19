@@ -1,7 +1,7 @@
 ## Setup Tips
 
 - For most setups, use "OpenXR" in the UEVR Tool before injecting it if it is available for your headset
-- **Quest** or similar headset using **Virtual Desktop**: Select "OpenXR"
+- **Quest** or similar headset using **Virtual Desktop**: Select "OpenXR" for UEVR *and* set "OpenXR Runtime" to "VDXR" in the Virtual Desktop Streamer config
 - **Quest** or **Rift** using **Oculus Link**: Select "OpenXR"
 - PC **Steam VR** headset: Select "OpenVR"
 - VR is a *performance hog*. If your frame-rate is super-terrible, try:
@@ -23,7 +23,7 @@ Did you set up UEVR, and "Inject" it into `FactoryGame-Win64-Shipping`? If so an
 ### Wait - I can use UEVR for other games?
 Well, yes - it's the "Unreal Engine Virtual Reality Tool". There's a lot of info about how to best configure it and how well it works for other games on the [Flat2VR Discord](https://flat2vr.com/). But the factory must grow...
 
-### Ok, I'm in VR but I can't aim straight and I can't build stuff/controllers don't work!
+### Ok, I'm in VR but the controllers don't work!
 If the mod is working (message "Ready for UEVR Injection..." shown before injecting UEVR), but controls aren't working, you most likely didn't import the provided [Satisfactory profile for UEVR](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGame-Win64-Shipping.zip), or have reset the settings.
 
 ### The in-game screens move about when I move my right controller!
@@ -49,6 +49,9 @@ Have you tried custom controller bindings before trying the mod? Check the file 
 ### How do I do (snapping, rotate, other...)?
 Most actions are available either in the right wrist panel for context actions, or the left wrist panel for information, equipment and quick-building.
 Many actions can also be done with the VR controllers - check the [[Controls]] page for how to use buttons, sticks and gestures.
+
+### One eye is black and/or there's lots of flickering!
+Are you using Virtual Desktop to connect? If so, make sure you pick OpenXR in the UEVR Tools *and* set the OpenXR Runtime to VDXR in the Virtual Desktop Streamer config.
 
 ### I have some other problem!
 If you have any other issue not covered here, or want to give some feedback, join the [#sf-support](https://discord.com/channels/747967102895390741/1247514744542335006) channel on Discord and tell us there.
