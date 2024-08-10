@@ -26,4 +26,11 @@ See the [Controls](Controls.md) for tips on buttons, stick and gestures for usin
 If you already have the "UEVR Enhancements" mod installed, loading the Satisfactory Mod Manager app should give an option to upgrade to the latest version.
 Alternatively, you can download a [release zip from github](https://github.com/dortamur/satisfactory-uevr-enhancements/releases) and unzip it to your Satisfactory `/Mods/` folder, replacing the existing `UEVREnhancements` mod directory.
 
-Make sure to download and import the latest [Satisfactory profile for UEVR](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGame-Win64-Shipping.zip), as it may have config adjustments to suit changes to the mod.
+If a mod update says there is also an update to the UEVR Profile, or you are prompted in-game by the mod, make sure to download and import the latest [Satisfactory profile for UEVR](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGame-Win64-Shipping.zip), as it may have config adjustments to suit changes to the mod. 
+
+It is recommended to reset your old UEVR profile before importing an updated profile. For a full clean UEVR Profile:
+- Download the latest [Satisfactory profile for UEVR](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGame-Win64-Shipping.zip)
+- Open the UEVR Tools menu after injecting into Satisfactory by pressing in both controller sticks simultaneously.
+- Select "Reset to Default Settings" at the top-left.
+- Close Satisfactory, and in the main UEVR Tools control panel, select "Import Config", and then select the `FactoryGame-Win64-Shipping.zip` file you downloaded
+Now you should be all set with a clean install of the latest profile!
