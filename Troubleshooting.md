@@ -40,8 +40,8 @@ You may need to drop back to flat-mode for manual mouse fiddling occasionally (h
 This can happen when the Satisfactory game window doesn't have focus. Did you Alt-tab to Satisfactory Calculator on another screen? Make sure Satisfactory has the active focus.
 
 ### Aieee! Smooth turn makes me want to hurl!
-*...adds "Snap Turn Option" to the To Do list...*
-Sorry. You can physically turn as an alternate turn option - swivel chairs and wireless headsets are good for this!
+Snap Turn is now supported! Go into the Main Menu, select "Mods" then "UEVR Enhancements", and change the "VR Turning Style" to "Snap Turning".
+Adjust the angle of the snap turn using the "Snap Turn Angle" setting. The value here is multiplied by 5, so for a snap-turn of 45 degrees, set this to 9.
 
 ### The controller buttons/sticks are doing different things than what is shown under the [[Controls]] page!
 Have you tried custom controller bindings before trying the mod? Check the file `%LocalAppData%\FactoryGame\Saved\Config\Windows\GameUserSettings.ini` and make sure there are *no* `mPlayerMappedKeys` entries in there for `Gamepad` keys, as they will clash with the mod control bindings.
