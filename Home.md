@@ -4,7 +4,7 @@
 
 **This mod does not enable VR! It adds VR controls and interactions. You will need the [Unreal Engine Virtual Reality Tool](https://uevr.io/) as well, which runs separately to Satisfactory, as well as the [Satisfactory profile for UEVR](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGame-Win64-Shipping.zip).**
 
-This mod is in alpha state, and is functional for core Satisfactory gameplay elements. However, it is still experimental, so things may change, and there is still much to improve and optimise.
+This mod is now in *beta*, with most game elements playable in VR - just in time for Satisfactory 1.0 to come out and break everything...
 
 - [Getting Started](Getting-Started)
   - [First Time Installation and Setup](Getting-Started#first-time-installation-and-setup)
@@ -12,6 +12,7 @@ This mod is in alpha state, and is functional for core Satisfactory gameplay ele
   - [Upgrading](Getting-Started#upgrading)
 - [Controls](Controls)
 - [Troubleshooting](Troubleshooting)
+- [Roadmap](Roadmap)
 
 If you enjoy this mod or my other content, please consider donating to my [completely optional tip jar](https://ko-fi.com/dortamur).
 
