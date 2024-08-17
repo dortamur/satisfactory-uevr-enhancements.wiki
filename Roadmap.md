@@ -25,6 +25,7 @@ Features that are planned - or at least under consideration. Things may change, 
 - Extra Controller Actions
 	- [ ] Long-press Build trigger for temporary Nudge mode (although button toggle is pretty good already)
 	- [ ] Long-press Equipment toggle to holster/draw
+	- [ ] Long-press B: Part/Equipment/Material radial select
 - Equipment & Pioneer representation
 	- [ ] Split Hover Pack / Hide right-hand / Custom Hover Pack separate controllers
 	- [ ] RH Nobelisk attachment - currently in UEVR Profile
@@ -43,6 +44,8 @@ Features that are planned - or at least under consideration. Things may change, 
 	- [ ] Vehicle exit
 	- [ ] Vehicle horn?
 - Interactions with in-game objects/buildings/machines
+	- [ ] Fix Shift-Click emulation
+	- [ ] "Space" toggle hand build
 	- [ ] World-space UI migration
 - New HUD specific to VR
 	- [ ] Resurrect prototype Initial "HUD" widget
