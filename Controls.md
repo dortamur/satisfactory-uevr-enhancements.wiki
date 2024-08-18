@@ -40,7 +40,7 @@ These controls are the defaults, and are used when not in a different mode (buil
 |                                      | ![Y](images/controller-buttons/button-y.png)                              | Flashlight                                      |
 | Right Stick                          | ![left/right](images/controller-buttons/joystick-right-2d-horizontal.png) | Turn left/right                                 |
 |                                      | ![up](images/controller-buttons/joystick-right-2d-up.png)                 | Right wrist menu select                         |
-|                                      | ![down](images/controller-buttons/joystick-right-2d-down.png)             | Reload/Ammo select - proposed (not implemented) |
+|                                      | ![down](images/controller-buttons/joystick-right-2d-down.png)             | Reload/Ammo select |
 | Right Trigger                        | ![press](images/controller-buttons/trigger-right.png)                     | Use equipment                                   |
 | Right Grip                           | ![press](images/controller-buttons/grip-right.png)                        | Interact                                        |
 | Right Stick Click                    | ![click](images/controller-buttons/joystick-right-pressed.png)            | Sample building                                 |
