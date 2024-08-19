@@ -22,6 +22,7 @@ Features that are planned - or at least under consideration. Things may change, 
 - Left Hand Menu Context/Info
 	- [ ] Use current equip icon/holster desaturated as Equip tab icon
 	- [ ] Move Objectives to LH panel (hide in main GUI)
+	- [ ] Add UI for configuring Build hotbars
 - Extra Controller Actions
 	- [ ] Long-press Build trigger for temporary Nudge mode (although button toggle is pretty good already)
 	- [ ] Long-press Equipment toggle to holster/draw
