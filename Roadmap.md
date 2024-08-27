@@ -13,6 +13,9 @@ Some big key features that would be nice to accomplish some day... Some of these
 
 Features that are planned - or at least under consideration. Things may change, or be cancelled!
 
+- User settings
+	- [ ] Alternate controller layouts/customisation
+	- [ ] "Left Handed" options to swap controls/panels
 - VR Pointer
 	- [ ] Pointer context - hide/show based on equipment or aimed at buildable
 	- [ ] Multiplayer sync
