@@ -30,6 +30,7 @@ Features that are planned - or at least under consideration. Things may change, 
 	- [ ] Long-press Build trigger for temporary Nudge mode (although button toggle is pretty good already)
 	- [ ] Long-press Equipment toggle to holster/draw
 	- [ ] Long-press B: Part/Equipment/Material radial select
+	- [ ] Copy/Paste context buttons only when pointing at a machine
 - Equipment & Pioneer representation
 	- [ ] Split Hover Pack / Hide right-hand / Custom Hover Pack separate controllers
 	- [ ] RH Nobelisk attachment - currently in UEVR Profile
