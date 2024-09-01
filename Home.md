@@ -14,7 +14,11 @@ This mod is now in *beta*, with most game elements playable in VR - just in time
 - [Troubleshooting](Troubleshooting)
 - [Roadmap](Roadmap)
 
+Check out the [Video Guide](https://www.youtube.com/watch?v=5PAEs0eoGuk) to see the mod in action!
+
 If you enjoy this mod or my other content, please consider donating to my [completely optional tip jar](https://ko-fi.com/dortamur).
+
+If you'd like to help out with development, the mod source is available on [github](https://github.com/dortamur/satisfactory-uevr-enhancements). You can contact me on Discord, on the [Satisfactory Modding server](https://discord.gg/xkVJ73E) or [Flat2VR Community](https://flat2vr.com/).
 
 ## Credits
 
@@ -23,6 +27,6 @@ If you enjoy this mod or my other content, please consider donating to my [compl
 - Calcipher for his modelling help for the new logo
 - [Praydog](https://github.com/praydog) and his awesome [UEVR Tool](https://uevr.io/)
 - [Satisfactory Modding Community](https://discord.gg/xkVJ73E) for their help, and the [Modding Documentation](https://docs.ficsit.app/satisfactory-modding/)
-- [Flat2VR Community](https://discord.com/channels/747967102895390741/1062167971956531340) for their enthusiastic support and feedback.
+- [Flat2VR Community](https://flat2vr.com/) for their enthusiastic support and feedback.
 - [Coffee Stain Studios](https://www.coffeestainstudios.com/) for making such an awesome game
 - [Oculus Controller Icons](https://www.figma.com/community/file/1277443078935776593) by Felix Z
