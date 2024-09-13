@@ -1,3 +1,5 @@
+_NOTE: The performance stats shown below are from Update 8. Now that 1.0 is out, performance should be a bit better. Please test with 1.0 and send me your stats so we can update this page with current information!_
+
 This is a summary of reported performance of using UEVR with Satisfactory and the UEVR Enhancements mod.
 
 To check your render resolution in UEVR Tools, click both thumbsticks in together to bring up the UEVR Tools settings. Select "Runtime" from the side menu, and it should show the "Render Resolution". 
