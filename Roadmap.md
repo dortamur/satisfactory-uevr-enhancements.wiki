@@ -48,10 +48,6 @@ Features that are planned - or at least under consideration. Things may change, 
 	- [ ] Vehicle steering
 	- [ ] Vehicle exit
 	- [ ] Vehicle horn?
-- Interactions with in-game objects/buildings/machines
-	- [ ] Fix Shift-Click emulation
-	- [ ] "Space" toggle hand build
-	- [ ] World-space UI migration
 - New HUD specific to VR
 	- [ ] Resurrect prototype Initial "HUD" widget
 	- [ ] Compass
@@ -131,7 +127,12 @@ Features that are implemented so far...
 		- [x] Button for Mode cycle ✅ 2024-05-07
 		- [x] Button for Hologram lock ✅ 2024-05-07
 	- [x] Vehicles basic driving support ✅ 2024-05-25
-- Equipment & Pioneer representation
+	- [x] Auto-slide option ✅ 2024-08-10
+- Equipment
+	- [x] Ammo Reload/Select ✅ 2024-07-27
+	- [x] Zipline Auto-sprint option ✅ 2024-09-13
+	- [x] Hand Scanner target selection/toggle ✅ 2024-10-06
+- Pioneer representation
 	- [x] Attach build gun to RH ✅ 2024-02-24
 	- [x] Attach other equipment to RH ✅ 2024-02-25
 	- [x] Attach consumable items to RH ✅ 2024-05-03
@@ -151,6 +152,13 @@ Features that are implemented so far...
 	- [x] Mouse-style interaction with default interaction menu screens ✅ 2024-04-21
 	- [x] Stick up/down to scroll UI pane with scrollbar (uses buttons, but works) ✅ 2024-05-08
 	- [x] "Close" when "Interact" pressed when already in Menu mode ✅ 2024-04-21
+	- [x] Improve Drag'n'Drop ✅ 2024-09-23
+	- [x] Fix Shift-Click emulation ✅ 2024-09-23
+	- [x] "Space" toggle hand build ✅ 2024-09-23
+	- [x] Overclock Calculator UI ✅ 2024-09-13
+	- [x] Scroll with Stick ✅ 2024-09-27
+	- [x] Freeze game UI in world space (don't track controller) ✅ 2024-09-28
+	- [x] Pause menu support ✅ 2024-10-04
 - New HUD specific to VR
 	- [x] Initial prototype "HUD" widget ✅ 2024-04-07
 	- [x] Health ✅ 2024-04-13
@@ -169,6 +177,5 @@ Features that are implemented so far...
 	- [x] Refactor VRCoordinator as a System ✅ 2024-08-04
 	- [x] Split Equipment handling out from `VRCoordinator` into separate class ✅ 2024-07-12
 	- [x] Split Input/Controller handling out from `VRCoordinator` into separate class and refactor ✅ 2024-07-27
-
 
 

@@ -1,6 +1,8 @@
-It is recommended to use the provided [Satisfactory profile for UEVR](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGame-Win64-Shipping.zip) alongside the "UEVR Enhancements" mod.
+It is required to use the provided Satisfactory profile for UEVR alongside the "UEVR Enhancements" mod, as it now includes a Lua script specific to the mod.
+	- [UEVR Profile for Steam Satisfactory](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGameSteam-Win64-Shipping.zip)
+	- [UEVR Profile for Epic Store Satisfactory](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGameEGS-Win64-Shipping.zip)
 
-If you want to set up your own profile, these are the recommended settings for best mod compatibility:
+If you want to change settings to tweak your own profile, these are the recommended settings for best mod compatibility:
 
 - Show Advanced Options: enable
 - VR

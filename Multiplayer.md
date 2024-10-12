@@ -1,0 +1,3 @@
+The UEVR Enhancements mod for Satisfactory is currently entirely client-side only. This means that you can use the mod to play in VR and join a Satisfactory host that doesn't have the mod, and other players don't need to have the mod.
+
+If the host does have the mod and clients are required to install the mod, then the mod will in no way impede normal "Flat" play. Until you inject UEVR, the game will play the same as normal, with the text "Ready for UEVR Injection..." displayed up the top-left. This message will disappear after a few minutes, and can be turned off entirely in the mod settings.
