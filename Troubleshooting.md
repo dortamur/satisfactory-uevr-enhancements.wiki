@@ -18,6 +18,7 @@ There are a few issues that have not yet been resolved in the mod. These current
 - Pioneer Customisation UI is currently not supported (and is really trippy)
 - Nobelisk throw is more of a dribble
 - Hypertube exit looks a bit painful
+- Mouse emulation doesn't work if the game does not have focus
 
 ## Troubleshooting Mod Setup
 
