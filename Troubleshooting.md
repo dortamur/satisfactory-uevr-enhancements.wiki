@@ -23,23 +23,23 @@ There are a few issues that have not yet been resolved in the mod. These current
 
 If the mod is not working, please follow these steps to verify you have correctly installed and set up both the UEVR Enhancements mod and the required UEVR tool and profile.
 - [ ] Check that SML is installed by running Satisfactory and verifying on the Main Menu that the Mod Loader is listed below the game version on the bottom left of the screen:
-  ![[troubleshoot-sml-version.png]]
+  <br/><img src="images/troubleshoot-sml-version.png" /><br/>
    If this is not shown, download the latest [Satisfactory Mod Manager](https://ficsit.app/), install it, enable mods, and search for and install the "UEVR Enhancements" mod
 - [ ] Check that the "UEVR Enhancements" mod is installed by running Satisfactory and selecting "Mods" from the main menu. Verify that "UEVR Enhancements" is listed. Select it to access mod options.
-  ![[troubleshoot-mod-loaded.png]]
+  <br/><img src="images/troubleshoot-mod-loaded.png" /><br/>
 - [ ] Check that UEVR Tools has the new UEVR Profile installed for Satisfactory and the UEVR Enhancements mod. 
 	- Run UEVR Tools and select "Open Global Directory". 
 	- Verify that there is a folder called `FactoryGameSteam-Win64-Shipping` if you use the Steam version of Satisfactory or `FactoryGameEGS-Win64-Shipping` if you use the Epic Store version of Satisfactory
 	- Open the `FactoryGameSteam-Win64-Shipping`/`FactoryGameEGS-Win64-Shipping` folder, and open the `scripts` folder. Check that it contains the file `UEVREnhancements.lua`
-	![[troubleshoot-uevr-script-installed.png]]
+	<br/><img src="images/troubleshoot-uevr-script-installed.png"/><br/>
 	If any of the above steps are not correct, then the UEVR Profile has not been installed properly. Check the [Getting Started](Getting-Started) page and follow the instructions to download and import the correct profile into UEVR.
 - [ ] Load a Satisfactory Save Game and verify that the "Ready for UEVR injection..." message is shown at the top-left (note: this may not show if you have disabled it in the mod settings)
-  ![[troubleshoot-ready-for-injection.png]]
+  <br/><img src="images/troubleshoot-ready-for-injection.png"/><br/>
 - [ ] Switch to the UEVR Tool and Inject into  `FactoryGameSteam-Win64-Shipping`/`FactoryGameEGS-Win64-Shipping`. Click both left and right sticks in at the same time to open the UEVR configuration. Check that:
 	- The UEVR Nightly build is 3rd October 2024 or *newer*
 	- The menu includes a "LuaLoader" section
 	- The Lua config shows "UEVREnhancements.lua" as a Known Script that is enabled
-	![[troubleshoot-uevr-script-loading.png]]
+	<br/><img src="images/troubleshoot-uevr-script-loading.png"/><br/>
 	If this is not the case, redownload and install the *nightly* UEVR build, and import the UEVR profile as detailed on the [Getting Started](Getting-Started) page 
 
 If you have any other issues, continue on to the next section...
