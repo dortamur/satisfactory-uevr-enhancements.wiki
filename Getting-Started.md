@@ -14,7 +14,7 @@ See the [Controls](Controls.md) for tips on buttons, stick and gestures for usin
 	- [UEVR Profile for Steam Satisfactory](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGameSteam-Win64-Shipping.zip)
 	- [UEVR Profile for Epic Store Satisfactory](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGameEGS-Win64-Shipping.zip).
 - Run `UEVRInjector.exe` and select "Import Config". Select the file `FactoryGameSteam-Win64-Shipping.zip` or `FactoryGameEGS-Win64-Shipping.zip` file downloaded in the previous step
-- Check the Setup Tips on the [[Troubleshooting]] page for other recommended settings for UEVR and Satisfactory
+- Check the [[Troubleshooting]] page if you're having problems with the setup, and for other recommended settings for UEVR and Satisfactory
 - Now you're ready to go!
 
 ## Starting Satisfactory with UEVR
