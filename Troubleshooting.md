@@ -33,7 +33,7 @@ If the mod is not working, please follow these steps to verify you have correctl
 	- Verify that there is a folder called `FactoryGameSteam-Win64-Shipping` if you use the Steam version of Satisfactory or `FactoryGameEGS-Win64-Shipping` if you use the Epic Store version of Satisfactory
 	- Open the `FactoryGameSteam-Win64-Shipping`/`FactoryGameEGS-Win64-Shipping` folder, and open the `scripts` folder. Check that it contains the file `UEVREnhancements.lua`
   <br/><img src="images/troubleshoot-uevr-script-installed.png"/><br/>
-  If any of the above steps are not correct, then the UEVR Profile has not been installed properly. Check the [Getting Started](Getting-Started) page and follow the instructions to download and import the correct profile into UEVR.
+  If any of the above steps are not correct, then the UEVR Profile has not been installed properly. Check the [Getting Started](Getting-Started) page and follow the instructions to download and import the correct profile into UEVR. *Make sure the zip file name of the profile is correct and does not have any trailing characters*
 - [ ] Load a Satisfactory Save Game and verify that the "Ready for UEVR injection..." message is shown at the top-left (note: this may not show if you have disabled it in the mod settings)
   <br/><img src="images/troubleshoot-ready-for-injection.png"/><br/>
 - [ ] Switch to the UEVR Tool and Inject into  `FactoryGameSteam-Win64-Shipping`/`FactoryGameEGS-Win64-Shipping`. Click both left and right sticks in at the same time to open the UEVR configuration. Check that:
@@ -85,5 +85,17 @@ Are you using Virtual Desktop to connect? If so, make sure you pick OpenXR in th
 ### I can't see the aiming dot in some environments!
 The aiming dot target defaults to "Red", albeit a white-hot red. You can change to a different colour through the mod options, which may be more visible for you.
 
-### I have some other problem!
-If you have any other issue not covered here, or want to give some feedback, join the [#sf-support](https://discord.com/channels/747967102895390741/1247514744542335006) channel on the [Flat2VR Discord](https://flat2vr.com) and tell us there.
+### I'm getting a double-render problem with things appearing twice
+Are you using an older pre-RTX graphics card, such as a NVIDIA 1080? If so, try launching with the Direct X11 mode
+
+### The game keeps crashing!
+This could be a number of things - here's some things to check:
+- If XR_APILAYER_MBUCCHIA_toolkit mentioned in the error dump, you're using OpenXR Toolkit, which causes this crash due to compatibility issues. Disable OpenXR Toolkit for Satisfactory.
+- If crashes on UEVR inject and you're using a Windows MR headset, try setting `r.ShadowQuality 0` on the console (press `~` to access) before injecting. If this works, you can add this to `%LocalAppData%\FactoryGame\Saved\Config\Windows\engine.ini` under a `[SystemSettings]` heading
+- If you're using Vulkan rendering, try using DirectX12 or DirectX11 instead
+
+### I have some other problem or want to give feedback!
+If you have any other issue not covered here, or want to give some feedback, please join the [Flat2VR Discord](https://flat2vr.com) and tell us there: 
+- Step #1: Join Flat2VR discord: [https://flat2vr.com/](https://flat2vr.com/ "https://flat2vr.com/")
+- Step #2: Join Satisfactory VR channels:    [#sf-join](https://discordapp.com/channels/747967102895390741/1247534737585864745)
+- Step #3: Check out the other Satisfactory VR channels, like #sf-general for general chat and feedback, #sf-support if you need some help, etc...

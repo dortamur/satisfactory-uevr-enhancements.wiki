@@ -13,7 +13,7 @@ See the [Controls](Controls.md) for tips on buttons, stick and gestures for usin
 - Download the Satisfactory profile for UEVR depending on where you bought Satisfactory:
 	- [UEVR Profile for Steam Satisfactory](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGameSteam-Win64-Shipping.zip)
 	- [UEVR Profile for Epic Store Satisfactory](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGameEGS-Win64-Shipping.zip).
-- Run `UEVRInjector.exe` and select "Import Config". Select the file `FactoryGameSteam-Win64-Shipping.zip` or `FactoryGameEGS-Win64-Shipping.zip` file downloaded in the previous step
+- Run `UEVRInjector.exe` and select "Import Config". Select the file `FactoryGameSteam-Win64-Shipping.zip` or `FactoryGameEGS-Win64-Shipping.zip` file downloaded in the previous step. **The filename must be exactly  `FactoryGameSteam-Win64-Shipping.zip` or `FactoryGameEGS-Win64-Shipping.zip` otherwise UEVR will not use the right one on injection!**
 - Check the [[Troubleshooting]] page if you're having problems with the setup, and for other recommended settings for UEVR and Satisfactory
 - Now you're ready to go!
 
@@ -38,5 +38,5 @@ It is recommended to reset your old UEVR profile before importing an updated pro
 	- [UEVR Profile for Epic Store Satisfactory](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGameEGS-Win64-Shipping.zip)
 - Open the UEVR Tools menu after injecting into Satisfactory by pressing in both controller sticks simultaneously.
 - Select "Reset to Default Settings" at the top-left.
-- Close Satisfactory, and in the main UEVR Tools control panel, select "Import Config", and then select the `FactoryGameSteam-Win64-Shipping` or `FactoryGameEGS-Win64-Shipping` file you downloaded
+- Close Satisfactory, and in the main UEVR Tools control panel, select "Import Config", and then select the `FactoryGameSteam-Win64-Shipping` or `FactoryGameEGS-Win64-Shipping` file you downloaded. **The filename must be exactly  `FactoryGameSteam-Win64-Shipping.zip` or `FactoryGameEGS-Win64-Shipping.zip` otherwise UEVR will not use the right one on injection!**
 Now you should be all set with a clean install of the latest profile!
