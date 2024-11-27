@@ -1,9 +1,15 @@
 ## Setup Tips
 
-- For most setups, use "OpenXR" in the UEVR Tool before injecting it if it is available for your headset
-- **Quest** or similar headset using **Virtual Desktop**: Select "OpenXR" for UEVR *and* set "OpenXR Runtime" to "VDXR" in the Virtual Desktop Streamer config
-- **Quest** or **Rift** using **Oculus Link**: Select "OpenXR"
-- PC **Steam VR** headset: Select "OpenVR"
+For most setups, use "OpenXR" in the UEVR Tool before injecting it if it is available for your headset
+### Quest / Pico
+- For best results use **Virtual Desktop**:
+	- Get Virtual Desktop for your headset: [Quest](https://www.meta.com/experiences/2017050365004772/), [Pico](https://store-global.picoxr.com/global/detail/1/3540), [Viveport](https://www.viveport.com/apps/057d9b7a-02eb-4f98-8b1e-13e92680f3df)
+	- Download the [**Virtual Desktop Streamer**](https://www.vrdesktop.net/) app and set "OpenXR Runtime" to "VDXR" in the Streamer config
+	- Select "OpenXR" for UEVR Tools
+- When using **Oculus Link**: Select "OpenXR"
+### Index / PC SteamVR
+- Select "OpenVR" for UEVR Tools
+### Performance
 - VR is a *performance hog*. If your frame-rate is super-terrible, try:
   - Turn off "Global Illumination"!
   - Drop your VR render resolution down
@@ -15,9 +21,9 @@
 
 There are a few issues that have not yet been resolved in the mod. These currently include:
 - Exiting to the main menu or Loading another save will crash the game
-- Pioneer Customisation UI is currently not supported (and is really trippy)
+- Pioneer Customisation UI is currently really trippy
 - Nobelisk throw is more of a dribble
-- Hypertube exit looks a bit painful
+- Reviving a Pioneer does not work
 - Mouse emulation doesn't work if the game does not have focus
 
 ## Troubleshooting Mod Setup
@@ -37,11 +43,11 @@ If the mod is not working, please follow these steps to verify you have correctl
 - [ ] Load a Satisfactory Save Game and verify that the "Ready for UEVR injection..." message is shown at the top-left (note: this may not show if you have disabled it in the mod settings)
   <br/><img src="images/troubleshoot-ready-for-injection.png"/><br/>
 - [ ] Switch to the UEVR Tool and Inject into  `FactoryGameSteam-Win64-Shipping`/`FactoryGameEGS-Win64-Shipping`. Click both left and right sticks in at the same time to open the UEVR configuration. Check that:
-	- The UEVR Nightly build is 3rd October 2024 or *newer*
+	- The UEVR version is 1.05 or newer, or a recent nightly build
 	- The menu includes a "LuaLoader" section
 	- The Lua config shows "UEVREnhancements.lua" as a Known Script that is enabled
   <br/><img src="images/troubleshoot-uevr-script-loading.png"/><br/>
-  If this is not the case, redownload and install the *nightly* UEVR build, and import the UEVR profile as detailed on the [Getting Started](Getting-Started) page 
+  If this is not the case, redownload and install UEVR [version 1.05 or newer]((https://github.com/praydog/UEVR/releases), and import the UEVR profile as detailed on the [Getting Started](Getting-Started) page 
 
 If you have any other issues, continue on to the next section...
 
@@ -59,7 +65,7 @@ Well, yes - it's the "Unreal Engine Virtual Reality Tool". There's a lot of info
 
 ### Ok, I'm in VR but the controllers don't work!
 If the mod is working (message "Ready for UEVR Injection..." shown before injecting UEVR), but controls aren't working, check that:
-- You are using a nightly build of UEVR newer than Oct 3 2024 - release 1.04 won't work
+- You are using [version 1.05 or newer]((https://github.com/praydog/UEVR/releases) of UEVR
 - You imported the correct Satisfactory profile for UEVR, and have not reset the settings
 
 ### The in-game screens move about when I move my right controller!
@@ -99,3 +105,4 @@ If you have any other issue not covered here, or want to give some feedback, ple
 - Step #1: Join Flat2VR discord: [https://flat2vr.com/](https://flat2vr.com/ "https://flat2vr.com/")
 - Step #2: Join Satisfactory VR channels:    [#sf-join](https://discordapp.com/channels/747967102895390741/1247534737585864745)
 - Step #3: Check out the other Satisfactory VR channels, like #sf-general for general chat and feedback, #sf-support if you need some help, etc...
+- Step #4: Check out the other UEVR channels, like #ue-support -  if you encounter graphical issues or problems injecting UEVR, this channel will most likely know more than in #sf-support

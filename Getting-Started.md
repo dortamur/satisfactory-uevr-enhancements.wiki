@@ -1,6 +1,6 @@
 This is a mod for Satisfactory intended to accompany Praydog's [Unreal Engine Virtual Reality Tool](https://uevr.io/), to provide VR-specific UI and interaction enhancements, to make playing Satisfactory in VR more practical and enjoyable.
 
-*This mod does not enable VR! It adds VR controls and interactions. You will need a nightly build of the [Unreal Engine Virtual Reality Tool](https://uevr.io/) as well, which runs separately to Satisfactory. You will also need the UEVR Profile to accompany this mod.*
+*This mod does not enable VR! It adds VR controls and interactions. You will need [version 1.05 or newer]((https://github.com/praydog/UEVR/releases)) of the [Unreal Engine Virtual Reality Tool](https://uevr.io/) as well, which runs separately to Satisfactory. You will also need the UEVR Profile to accompany this mod.*
 
 See the [Controls](Controls.md) for tips on buttons, stick and gestures for using VR controllers.
 
@@ -8,7 +8,7 @@ See the [Controls](Controls.md) for tips on buttons, stick and gestures for usin
 
 - Download and install the [Satisfactory Mod Manager](https://ficsit.app/) app
 - Go to the [UEVR Enhancements mod page](https://ficsit.app/mod/UEVREnhancements) and select "**↓ Install**" latest version from the right of the page. This should open Satisfactory Mod Manager, install this mod, along with its dependencies. 
-- Download a recent [nightly build](https://github.com/praydog/UEVR-nightly/releases) of the Unreal Engine Virtual Reality (UEVR) Tool (at least Oct 3 2024) - this is _required_ and the mod will not work without it!
+- Download [version 1.05 or newer]((https://github.com/praydog/UEVR/releases) of the Unreal Engine Virtual Reality (UEVR) Tool - this is _required_ and the mod will not work without it!
 - Unzip it to a folder somewhere, and create a shortcut to `UEVRInjector.exe`
 - Download the Satisfactory profile for UEVR depending on where you bought Satisfactory:
 	- [UEVR Profile for Steam Satisfactory](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGameSteam-Win64-Shipping.zip)
@@ -28,7 +28,7 @@ See the [Controls](Controls.md) for tips on buttons, stick and gestures for usin
 If you already have the "UEVR Enhancements" mod installed, loading the Satisfactory Mod Manager app should give an option to upgrade to the latest version.
 Alternatively, you can download a [release zip from github](https://github.com/dortamur/satisfactory-uevr-enhancements/releases) and unzip it to your Satisfactory `/FactoryGame/Mods/` folder, replacing the existing `UEVREnhancements` mod directory.
 
-If this is your first upgrade for Satisfactory 1.0 or newer make sure you are running a recent [nightly build](https://github.com/praydog/UEVR-nightly/releases) of UEVR Tools (at least Oct 3 2024) - this is _required_ and the mod will not work without it!
+If this is your first upgrade for Satisfactory 1.0 or newer make sure you are running [version 1.05 or newer]((https://github.com/praydog/UEVR/releases)) of UEVR Tools.
 
 If a mod update says there is also an update to the UEVR Profile, or you are prompted in-game by the mod, make sure to download and import the latest Satisfactory profile for UEVR, as it may have config adjustments to suit changes to the mod. 
 
