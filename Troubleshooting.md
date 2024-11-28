@@ -6,16 +6,18 @@ For most setups, use "OpenXR" in the UEVR Tool before injecting it if it is avai
 	- Get Virtual Desktop for your headset: [Quest](https://www.meta.com/experiences/2017050365004772/), [Pico](https://store-global.picoxr.com/global/detail/1/3540), [Viveport](https://www.viveport.com/apps/057d9b7a-02eb-4f98-8b1e-13e92680f3df)
 	- Download the [**Virtual Desktop Streamer**](https://www.vrdesktop.net/) app and set "OpenXR Runtime" to "VDXR" in the Streamer config
 	- Select "OpenXR" for UEVR Tools
-- When using **Oculus Link**: Select "OpenXR"
+- When using **Oculus Link**: Select "OpenXR" - but "OpenVR" works ok
+- When using **Steam Link**: Select "OpenVR" - do *not* use "OpenXR" as it is busted. 
+- Of the two free options Oculus Link and OpenXR are better performance than Steam Link.
 ### Index / PC SteamVR
 - Select "OpenVR" for UEVR Tools
 ### Performance
-- VR is a *performance hog*. If your frame-rate is super-terrible, try:
-  - Turn off "Global Illumination"!
-  - Drop your VR render resolution down
-  - Use DLSS and set it to "Performance" (for NVIDIA cards)
-  - Check you're using the right one out of OpenVR/OpenXR
-- ...let me know what works best for your setup!
+VR is a *performance hog*. If your frame-rate is super-terrible, try:
+- Turn off "Global Illumination"!
+- Drop your VR render resolution down
+- Use DLSS and set it to "Performance" (for NVIDIA cards)
+- Check you're using the right one out of OpenVR/OpenXR
+...let me know what works best for your setup!
 
 ## Known Issues
 
