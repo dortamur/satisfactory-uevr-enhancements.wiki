@@ -8,7 +8,7 @@ See the [Controls](Controls.md) for tips on buttons, stick and gestures for usin
 
 - Download and install the [Satisfactory Mod Manager](https://ficsit.app/) app
 - Go to the [UEVR Enhancements mod page](https://ficsit.app/mod/UEVREnhancements) and select "**↓ Install**" latest version from the right of the page. This should open Satisfactory Mod Manager, install this mod, along with its dependencies. 
-- Download [version 1.05 or newer]((https://github.com/praydog/UEVR/releases) of the Unreal Engine Virtual Reality (UEVR) Tool - this is _required_ and the mod will not work without it!
+- Download [version 1.05 or newer](https://github.com/praydog/UEVR/releases) of the Unreal Engine Virtual Reality (UEVR) Tool - this is _required_ and the mod will not work without it!
 - Unzip it to a folder somewhere, and create a shortcut to `UEVRInjector.exe`
 - Download the Satisfactory profile for UEVR depending on where you bought Satisfactory:
 	- [UEVR Profile for Steam Satisfactory](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGameSteam-Win64-Shipping.zip)
