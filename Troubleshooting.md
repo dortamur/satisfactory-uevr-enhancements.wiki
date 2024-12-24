@@ -41,7 +41,7 @@ If the mod is not working, please follow these steps to verify you have correctl
 	- Verify that there is a folder called `FactoryGameSteam-Win64-Shipping` if you use the Steam version of Satisfactory or `FactoryGameEGS-Win64-Shipping` if you use the Epic Store version of Satisfactory
 	- Open the `FactoryGameSteam-Win64-Shipping`/`FactoryGameEGS-Win64-Shipping` folder, and open the `scripts` folder. Check that it contains the file `UEVREnhancements.lua`
   <br/><img src="images/troubleshoot-uevr-script-installed.png"/><br/>
-  If any of the above steps are not correct, then the UEVR Profile has not been installed properly. Check the [Getting Started](Getting-Started) page and follow the instructions to download and import the correct profile into UEVR. *Make sure the zip file name of the profile is correct and does not have any trailing characters*
+  If any of the above steps are not correct, then the UEVR Profile has not been installed properly. Check the [Getting Started](Getting-Started) page and follow the instructions to download and import the correct profile into UEVR. *Make sure the zip file name of the profile is correct and does not have any trailing characters!*
 - [ ] Load a Satisfactory Save Game and verify that the "Ready for UEVR injection..." message is shown at the top-left (note: this may not show if you have disabled it in the mod settings)
   <br/><img src="images/troubleshoot-ready-for-injection.png"/><br/>
 - [ ] Switch to the UEVR Tool and Inject into  `FactoryGameSteam-Win64-Shipping`/`FactoryGameEGS-Win64-Shipping`. Click both left and right sticks in at the same time to open the UEVR configuration. Check that:
