@@ -7,6 +7,8 @@ See the [Controls](Controls.md) for tips on buttons, stick and gestures for usin
 ## First Time Installation and Setup
 
 If you prefer, there is now a [Video Setup Guide](https://www.youtube.com/watch?v=Hxy5kKsCVNw) to installing the mod. 
+<a href="https://www.youtube.com/watch?v=Hxy5kKsCVNw"><img align="right" width="240" height="180" alt="Video Setup Guide" src="https://img.youtube.com/vi/Hxy5kKsCVNw/0.jpg"/></a>
+
 Otherwise follow the steps below:
 - Download and install the [Satisfactory Mod Manager](https://ficsit.app/) app
 - Go to the [UEVR Enhancements mod page](https://ficsit.app/mod/UEVREnhancements) and select "**↓ Install**" latest version from the right of the page. This should open Satisfactory Mod Manager, install this mod, along with its dependencies. 
