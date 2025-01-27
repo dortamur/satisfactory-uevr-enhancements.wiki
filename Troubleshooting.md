@@ -45,11 +45,11 @@ If the mod is not working, please follow these steps to verify you have correctl
 - [ ] Load a Satisfactory Save Game and verify that the "Ready for UEVR injection..." message is shown at the top-left (note: this may not show if you have disabled it in the mod settings)
   <br/><img src="images/troubleshoot-ready-for-injection.png"/><br/>
 - [ ] Switch to the UEVR Tool and Inject into  `FactoryGameSteam-Win64-Shipping`/`FactoryGameEGS-Win64-Shipping`. Click both left and right sticks in at the same time to open the UEVR configuration. Check that:
-	- The UEVR version is 1.05 or newer, or a recent nightly build
+	- The UEVR version is version nightly 983 or newer
 	- The menu includes a "LuaLoader" section
 	- The Lua config shows "UEVREnhancements.lua" as a Known Script that is enabled
   <br/><img src="images/troubleshoot-uevr-script-loading.png"/><br/>
-  If this is not the case, redownload and install UEVR [version 1.05 or newer]((https://github.com/praydog/UEVR/releases), and import the UEVR profile as detailed on the [Getting Started](Getting-Started) page 
+  If this is not the case, redownload and install UEVR [version nightly 983 or newer](https://github.com/praydog/UEVR-nightly/releases), and import the UEVR profile as detailed on the [Getting Started](Getting-Started) page 
 
 If you have any other issues, continue on to the next section...
 
@@ -67,7 +67,7 @@ Well, yes - it's the "Unreal Engine Virtual Reality Tool". There's a lot of info
 
 ### Ok, I'm in VR but the controllers don't work!
 If the mod is working (message "Ready for UEVR Injection..." shown before injecting UEVR), but controls aren't working, check that:
-- You are using [version 1.05 or newer]((https://github.com/praydog/UEVR/releases) of UEVR
+- You are using [version nightly 983 or newer](https://github.com/praydog/UEVR-nightly/releases) of UEVR
 - You imported the correct Satisfactory profile for UEVR, and have not reset the settings
 
 ### The in-game screens move about when I move my right controller!
