@@ -24,8 +24,8 @@ Features that are planned - or at least under consideration. Things may change, 
 	- [ ] Haptics on interaction
 - Left Hand Menu Context/Info
 	- [ ] Use current equip icon/holster desaturated as Equip tab icon
-	- [ ] Move Objectives to LH panel (hide in main GUI)
-	- [ ] Add UI for configuring Build hotbars
+	- [x] Move Objectives to LH panel (hide in main GUI) ✅ 2025-03-02
+	- [x] Add UI for configuring Build hotbars ✅ 2024-10-23
 - Extra Controller Actions
 	- [ ] Long-press Build trigger for temporary Nudge mode (although button toggle is pretty good already)
 	- [ ] Long-press Equipment toggle to holster/draw
@@ -37,22 +37,21 @@ Features that are planned - or at least under consideration. Things may change, 
 	- [ ] Hands
 	- [ ] Full VRIK arms/body
 - Immersive VR Interactions
-	- [ ] VR "swing" Stun-Stick
+	- [x] VR "swing" Stun-Stick ✅ 2025-03-02
 	- [ ] VR Nobelisk detonation interaction (push plunger)
-	- [ ] VR "eat" consumable/inhaler
+	- [x] VR "eat" consumable/inhaler ✅ 2025-03-02
 	- [ ] Boom Box custom interaction controls
 	- [ ] Zipline custom interaction (hold above head/player offset)
-	- [ ] Over the shoulder Holster
+	- [x] Over the shoulder Holster ✅ 2025-03-02
 	- [ ] Launch Payload button-mash
 	- [ ] Pat Lizard Doggos
 	- [ ] Vehicle steering
 	- [ ] Vehicle exit
 	- [ ] Vehicle horn?
 - New HUD specific to VR
-	- [ ] Resurrect prototype Initial "HUD" widget
-	- [ ] Compass
-	- [ ] Health
-	- [ ] Equipment status
+	- [x] Compass ✅ 2025-03-02
+	- [x] Health ✅ 2024-12-03
+	- [x] Equipment status ✅ 2024-12-03
 	- [ ] Danger indicators?
 - Vehicle camera/controls adjustments
 	- [ ] Cyber Wagon?

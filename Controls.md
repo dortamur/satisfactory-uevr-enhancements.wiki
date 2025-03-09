@@ -24,6 +24,19 @@ Due to how the UEVR Injector works, the default UI screens will move about as th
 To interact with these screens, keep the right controller facing forward, and use the left controller as an emulated mouse to interact with the screen.
 Note: The current implementation is not a complete mouse replacement, and sometimes not reliable, although most mouse-like actions such as clicking buttons and drag and drop *should* work.
 
+## Gestures
+
+There are some gesture-based actions as alternatives to selecting options from the wrist panel controls:
+
+|                                      |                                                       |                   |
+| ------------------------------------ | ----------------------------------------------------- | ----------------- |
+| Swing/thrust Melee weapon            |                                                       | Attack!           |
+| Left controller to left side of head | ![press](images/controller-buttons/trigger-left.png)  | Toggle Flashlight |
+|                                      | ![press](images/controller-buttons/grip-left.png)     | Toggle HUD        |
+| Right controller over right shoulder | ![press](images/controller-buttons/trigger-right.png) | Holster equipment |
+|                                      | ![press](images/controller-buttons/grip-right.png)    | Open inventory    |
+| Hold food to your mouth              |                                                       | Eat it!           |
+
 ## Default Controls
 
 These controls are the defaults, and are used when not in a different mode (building, driving, hypertube, etc...). In other modes, if there is no change to a control, these defaults may still apply. eg; you can move while building.
@@ -103,6 +116,7 @@ These controls apply to most vehicles, including drivable vehicles and trains.
 | Right Trigger     | ![press](images/controller-buttons/trigger-right.png)                    | Accelerate               |
 | Right Grip        | ![press](images/controller-buttons/grip-right.png)                       | Exit Vehicle             |
 | Right Stick Click | ![click](images/controller-buttons/joystick-right-pressed.png)           | Driving menu/Trains menu |
+| Left Stick Click  | ![click](images/controller-buttons/joystick-left-pressed.png)            | Recenter camera          |
 
 ## Default Satisfactory UI
 

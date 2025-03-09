@@ -32,7 +32,7 @@ Otherwise follow the steps below:
 If you already have the "UEVR Enhancements" mod installed, loading the Satisfactory Mod Manager app should give an option to upgrade to the latest version.
 Alternatively, you can download a [release zip from github](https://github.com/dortamur/satisfactory-uevr-enhancements/releases) and unzip it to your Satisfactory `/FactoryGame/Mods/` folder, replacing the existing `UEVREnhancements` mod directory.
 
-If this is your first upgrade for Satisfactory 1.0 or newer make sure you are running [version nightly 983 or newer](https://github.com/praydog/UEVR-nightly/releases)) of UEVR Tools.
+If this is your first upgrade for Satisfactory 1.0 or newer make sure you are running [version nightly 983 or newer](https://github.com/praydog/UEVR-nightly/releases) of UEVR Tools.
 
 If a mod update says there is also an update to the UEVR Profile, or you are prompted in-game by the mod, make sure to download and import the latest Satisfactory profile for UEVR, as it may have config adjustments to suit changes to the mod. 
 
