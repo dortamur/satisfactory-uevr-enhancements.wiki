@@ -31,6 +31,7 @@ There are some gesture-based actions as alternatives to selecting options from t
 |                                      |                                                       |                   |
 | ------------------------------------ | ----------------------------------------------------- | ----------------- |
 | Swing/thrust Melee weapon            |                                                       | Attack!           |
+| Swing both hands back and forth while walking      |                                         | Sprint!           |
 | Left controller to left side of head | ![press](images/controller-buttons/trigger-left.png)  | Toggle Flashlight |
 |                                      | ![press](images/controller-buttons/grip-left.png)     | Toggle HUD        |
 | Right controller over right shoulder | ![press](images/controller-buttons/trigger-right.png) | Holster equipment |
