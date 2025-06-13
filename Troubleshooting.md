@@ -22,11 +22,11 @@ VR is a *performance hog*. If your frame-rate is super-terrible, try:
 ## Known Issues
 
 There are a few issues that have not yet been resolved in the mod. These currently include:
-- Exiting to the main menu or Loading another save will crash the game
-- Pioneer Customisation UI is currently really trippy
+- Pioneer Customisation UI is still trippy, but is now useable
 - Nobelisk throw is more of a dribble
 - Reviving a Pioneer does not work
 - Mouse emulation doesn't work if the game does not have focus
+- Hand-mining does not work if looking directly at the mine node (???)
 
 ## Troubleshooting Mod Setup
 
@@ -77,7 +77,7 @@ This should no longer be an issue now - it's fixed! If you are still seeing this
 This can happen when the Satisfactory game window doesn't have focus. Did you Alt-tab to Satisfactory Calculator on another screen? Make sure Satisfactory has the active focus.
 
 ### Aieee! Smooth turn makes me want to hurl!
-Snap Turn is now supported! Go into the Main Menu, select "Mods" then "UEVR Enhancements", and change the "VR Turning Style" to "Snap Turning".
+Snap Turn is supported! Go into the Main Menu, select "Mods" then "UEVR Enhancements", and change the "VR Turning Style" to "Snap Turning".
 Adjust the angle of the snap turn using the "Snap Turn Angle" setting. The value here is multiplied by 5, so for a snap-turn of 45 degrees, set this to 9.
 
 ### The controller buttons/sticks are doing different things than what is shown under the [[Controls]] page!

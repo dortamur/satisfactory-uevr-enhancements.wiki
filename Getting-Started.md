@@ -26,6 +26,7 @@ Otherwise follow the steps below:
 - Run Satisfactory, and load into your saved game (or start a new game). You should see "Ready for UEVR Injection..." up the top-left if the mod is installed correctly.
 - Make sure your VR headset is connected and ready
 - Run the UEVR tool, select `FactoryGameSteam-Win64-Shipping` or `FactoryGameEGS-Win64-Shipping` from the Inject menu, and inject into the game
+- Note: You can now Inject while still in the main menu, but if you have issues with games crashing on loading, it is recommended to inject after loading your save game.
 
 ## Upgrading
 

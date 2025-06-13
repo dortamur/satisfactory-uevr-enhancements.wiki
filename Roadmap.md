@@ -4,10 +4,10 @@ This is a rough to-do list of features, ideas, and goals...
 
 Some big key features that would be nice to accomplish some day... Some of these are expanded in the "Planned" list below...
 - Native VR implementation (not relying on UEVR)
-- Interactive Gestures
-- Full VRIK Body
+- Interactive Gestures - some are now implemented!
+- Full VRIK Body - we now have hands!
 - Network sync of body gestures/movement (including to flat players)
-- Much improved Game UI behaviour (ongoing quest)
+- Much improved Game UI behaviour - it's improving
 
 # To Do
 
@@ -15,7 +15,7 @@ Features that are planned - or at least under consideration. Things may change, 
 
 - User settings
 	- [ ] Alternate controller layouts/customisation
-	- [ ] "Left Handed" options to swap controls/panels
+	- [x] "Left Handed" options to swap controls/panels ✅ 2025-03-21
 - VR Pointer
 	- [ ] Pointer context - hide/show based on equipment or aimed at buildable
 	- [ ] Multiplayer sync
@@ -29,12 +29,12 @@ Features that are planned - or at least under consideration. Things may change, 
 - Extra Controller Actions
 	- [ ] Long-press Build trigger for temporary Nudge mode (although button toggle is pretty good already)
 	- [ ] Long-press Equipment toggle to holster/draw
-	- [ ] Long-press B: Part/Equipment/Material radial select
+	- [x] Long-press B: Part/Equipment/Material radial select ✅ 2025-05-02
 	- [ ] Copy/Paste context buttons only when pointing at a machine
 - Equipment & Pioneer representation
-	- [ ] Split Hover Pack / Hide right-hand / Custom Hover Pack separate controllers
-	- [ ] RH Nobelisk attachment - currently in UEVR Profile
-	- [ ] Hands
+	- [x] Split Hover Pack / Hide right-hand / Custom Hover Pack separate controllers ✅ 2025-03-23
+	- [ ] RH Nobelisk attachment - improved
+	- [x] Hands ✅ 2025-05-24
 	- [ ] Full VRIK arms/body
 - Immersive VR Interactions
 	- [x] VR "swing" Stun-Stick ✅ 2025-03-02
@@ -52,6 +52,8 @@ Features that are planned - or at least under consideration. Things may change, 
 	- [x] Compass ✅ 2025-03-02
 	- [x] Health ✅ 2024-12-03
 	- [x] Equipment status ✅ 2024-12-03
+	- [x] Objectives/Milestones ✅ 2025-03-16
+	- [x] To Do list ✅ 2025-02-08
 	- [ ] Danger indicators?
 - Vehicle camera/controls adjustments
 	- [ ] Cyber Wagon?
@@ -73,6 +75,7 @@ Features that are implemented so far...
 - Early Game UI changes:
 	- [x] Hide Scanner until usable - nah, you use it really early ✅ 2024-07-02
 	- [x] Hide Map until usable ✅ 2024-06-05
+	- [x] VR Onboarding custom help ✅ 2025-03-14
 - Right Hand Menu Context/Info
 	- [x] Switch sub-menus based on State (and sub-states like Nudge mode) ✅ 2024-02-10
 	- Dismantle State
