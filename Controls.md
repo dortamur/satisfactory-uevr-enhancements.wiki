@@ -50,32 +50,39 @@ There are some gesture-based actions as alternatives to selecting options from t
 
 These controls are the defaults, and are used when not in a different mode (building, driving, hypertube, etc...). In other modes, if there is no change to a control, these defaults may still apply. eg; you can move while building.
 
-|                                      |                                                                           |                                  |
-| ------------------------------------ | ------------------------------------------------------------------------- | -------------------------------- |
-| Left Stick                           | ![up/down](images/controller-buttons/joystick-left-2d-vertical.png)       | Move forward/backward            |
-|                                      | ![left/right](images/controller-buttons/joystick-left-2d-horizontal.png)  | Strafe left/right                |
-| Left Stick Click                     | ![click](images/controller-buttons/joystick-left-pressed.png)             | Toggle sprint (while moving)     |
-|                                      | ![click](images/controller-buttons/joystick-left-pressed.png)             | Ping (while still)               |
-| Left Trigger                         | ![press](images/controller-buttons/trigger-left.png)                      | Jump/Up                          |
-| Left Grip                            | ![press](images/controller-buttons/grip-left.png)                         | Crouch/Down                      |
-| Left Buttons                         | ![X](images/controller-buttons/button-x.png)                              | Dismantle mode                   |
-|                                      | ![Y](images/controller-buttons/button-y.png)                              | Holster equipment / Repeat Scan  |
-|                                      | ![Hold Y](images/controller-buttons/button-y-pressed.png)                 | Scan select radial menu          |
-| Right Stick                          | ![left/right](images/controller-buttons/joystick-right-2d-horizontal.png) | Turn left/right                  |
-|                                      | ![up](images/controller-buttons/joystick-right-2d-up.png)                 | Right wrist menu select          |
-|                                      | ![down](images/controller-buttons/joystick-right-2d-down.png)             | Reload / Ammo select             |
-| Right Trigger                        | ![press](images/controller-buttons/trigger-right.png)                     | Use equipment                    |
-| Right Grip                           | ![press](images/controller-buttons/grip-right.png)                        | Interact                         |
-| Right Stick Click                    | ![click](images/controller-buttons/joystick-right-pressed.png)            | Sample building                  |
-| Right Buttons                        | ![A](images/controller-buttons/button-a.png)                              | Open build menu / Secondary fire |
-|                                      | ![Hold A](images/controller-buttons/button-a-pressed.png)                 | Quick build radial menu          |
-|                                      | ![B](images/controller-buttons/button-b.png)                              | Cycle through equipment          |
-|                                      | ![Hold B](images/controller-buttons/button-b-pressed.png)                 | Select equipment radial menu     |
-| &nbsp;                               |                                                                           |                                  |
-| **Right Wrist Menu Stick-Selection** |                                                                           |                                  |
-| Right Stick Up                       | ![up](images/controller-buttons/joystick-right-2d-up.png)                 | Begin right wrist menu select    |
-| Right Stick Left/Right               | ![up/left/right](images/controller-buttons/joystick-right-up-side.png)    | Highlight menu item              |
-| Right Trigger                        | ![press](images/controller-buttons/trigger-right.png)                     | Select highlighted menu item     |
+|                                      |                                                                           |                                                                                           |
+| ------------------------------------ | ------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| Left Stick                           | ![up/down](images/controller-buttons/joystick-left-2d-vertical.png)       | Move forward/backward                                                                     |
+|                                      | ![left/right](images/controller-buttons/joystick-left-2d-horizontal.png)  | Strafe left/right                                                                         |
+| Left Stick Click                     | ![click](images/controller-buttons/joystick-left-pressed.png)             | Toggle sprint (while moving)                                                              |
+|                                      | ![click](images/controller-buttons/joystick-left-pressed.png)             | Ping (while still)                                                                        |
+| Left Trigger                         | ![press](images/controller-buttons/trigger-left.png)                      | Jump/Up                                                                                   |
+| Left Grip                            | ![press](images/controller-buttons/grip-left.png)                         | Crouch/Down                                                                               |
+| Left Buttons                         | ![X](images/controller-buttons/button-x.png)                              | Dismantle mode                                                                            |
+|                                      | ![Y](images/controller-buttons/button-y.png)                              | Holster equipment / Repeat Scan                                                           |
+|                                      | ![Hold Y](images/controller-buttons/button-y-pressed.png)                 | Scan select radial menu                                                                   |
+| Right Stick                          | ![left/right](images/controller-buttons/joystick-right-2d-horizontal.png) | Turn left/right                                                                           |
+|                                      | ![up](images/controller-buttons/joystick-right-2d-up.png)                 | Right wrist menu select                                                                   |
+|                                      | ![down](images/controller-buttons/joystick-right-2d-down.png)             | Reload / Ammo select                                                                      |
+| Right Trigger                        | ![press](images/controller-buttons/trigger-right.png)                     | Use equipment                                                                             |
+| Right Grip                           | ![press](images/controller-buttons/grip-right.png)                        | Interact                                                                                  |
+| Right Stick Click                    | ![click](images/controller-buttons/joystick-right-pressed.png)            | Sample building                                                                           |
+| Right Buttons                        | ![A](images/controller-buttons/button-a.png)                              | Open build menu                                                                           |
+|                                      | ![Hold A](images/controller-buttons/button-a-pressed.png)                 | Quick build radial menu                                                                   |
+|                                      | ![B](images/controller-buttons/button-b.png)                              | Cycle through equipment                                                                   |
+|                                      | ![Hold B](images/controller-buttons/button-b-pressed.png)                 | Select equipment radial menu                                                              |
+| &nbsp;                               |                                                                           |                                                                                           |
+| **Right Wrist Menu Stick-Selection** |                                                                           |                                                                                           |
+| Right Stick Up                       | ![up](images/controller-buttons/joystick-right-2d-up.png)                 | Begin right wrist menu select                                                             |
+| Right Stick Left/Right               | ![up/left/right](images/controller-buttons/joystick-right-up-side.png)    | Highlight menu item                                                                       |
+| Right Trigger                        | ![press](images/controller-buttons/trigger-right.png)                     | Select highlighted menu item                                                              |
+|                                      |                                                                           |                                                                                           |
+| **Equipment**                        |                                                                           |                                                                                           |
+| Right Buttons                        | ![A](images/controller-buttons/button-a.png)                              | Secondary fire: Nobelisk detonation, Zipline toggle                                       |
+|                                      | ![B](images/controller-buttons/button-b.png)                              | Cycle through equipment                                                                   |
+|                                      | ![Hold B](images/controller-buttons/button-b-pressed.png)                 | Select equipment radial menu                                                              |
+| Right Stick Down                     | ![down](images/controller-buttons/joystick-right-2d-down.png)             | Brief: Reload current ammo                                                                |
+|                                      | ![down](images/controller-buttons/joystick-right-2d-down.png)             | Hold: Equipment Radial Menu: Ammo selection, Scanner selection, Toggle Chainsaw Area Mode |
 
 ## Building
 
