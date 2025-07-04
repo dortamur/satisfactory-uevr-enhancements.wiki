@@ -17,6 +17,7 @@ VR is a *performance hog*. If your frame-rate is super-terrible, try:
 - Drop your VR render resolution down
 - Use DLSS and set it to "Performance" (for NVIDIA cards)
 - Check you're using the right one out of OpenVR/OpenXR
+- Start with "medium" graphics settings in-game
 ...let me know what works best for your setup!
 
 ## Known Issues

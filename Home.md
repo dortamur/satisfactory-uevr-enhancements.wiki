@@ -2,14 +2,14 @@
 
 <img align="right" src="images/UEVR Enhancements Logo 256.png"/>This is a [mod for Satisfactory](https://ficsit.app/mod/UEVREnhancements) intended to accompany Praydog's [Unreal Engine Virtual Reality (UEVR) Tool](https://uevr.io/), to provide VR-specific UI and interaction enhancements, to make playing Satisfactory in VR more practical and enjoyable.
 
-**Note: With the release of Satisfactory 1.1, version 0.9.15 and earlier of UEVR Enhancements will no longer work! An update is currently being tested, and information shown here now pertains to the upcoming release, not 0.9.15!**
+**Note: UEVR Enhancements v1.0.0 is out and works with Satisfactory 1.1!**
 
 **This mod does not enable VR by itself!** 
 You will also need:
 - UEVR Injector Tool version [nightly 983 or newer](https://github.com/praydog/UEVR-nightly/releases) 
 - The Satisfactory profile for UEVR depending on where you bought Satisfactory:
-	- [UEVR Profile for Steam Satisfactory](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/refs/heads/feature/1.0.0-updates/UEVR/FactoryGameSteam-Win64-Shipping.zip) from version 1.0.0-alpha3
-	- [UEVR Profile for Epic Store Satisfactory](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/refs/heads/feature/1.0.0-updates/UEVR/FactoryGameEGS-Win64-Shipping.zip) from version 1.0.0-alpha3
+	- [UEVR Profile for Steam Satisfactory](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGameSteam-Win64-Shipping.zip)
+	- [UEVR Profile for Epic Store Satisfactory](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGameEGS-Win64-Shipping.zip)
 
 See the [Getting Started](Getting-Started) page for full installation details, and the [Troubleshooting](Troubleshooting) page if you have problems getting it working.
 See the [Controls](https://github.com/dortamur/satisfactory-uevr-enhancements/wiki/Controls) for tips on usage, and check the [Roadmap](https://github.com/dortamur/satisfactory-uevr-enhancements/wiki/Roadmap) for current progress and future goals.
