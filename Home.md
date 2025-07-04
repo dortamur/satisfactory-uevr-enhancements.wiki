@@ -28,7 +28,7 @@ You can also [pop by my twitch channel](https://www.twitch.tv/dortamur) to see t
 
 ## Support this project
 
-<a href='https://ko-fi.com/dortamur' target='_blank'><img height='36' style='border:0px;height:36px;float:right;' src='https://storage.ko-fi.com/cdn/kofi5.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>If you enjoy this mod or my other content, please consider donating to my [completely optional tip jar](https://ko-fi.com/dortamur) or on [patreon](https://patreon.com/Dortamur).
+<a href='https://ko-fi.com/dortamur' target='_blank'><img height='36' style='border:0px;height:36px;float:right;' align="right" src='https://storage.ko-fi.com/cdn/kofi5.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>If you enjoy this mod or my other content, please consider donating to my [completely optional tip jar](https://ko-fi.com/dortamur) or join my [patreon](https://patreon.com/Dortamur).
 
 If you're interested in purchasing a Quest VR headset, using my [referral link](https://www.meta.com/referrals/link/Dortamur) supports me and gives you store credit!
 
