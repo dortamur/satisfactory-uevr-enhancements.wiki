@@ -14,10 +14,10 @@ For most setups, use "OpenXR" in the UEVR Tool before injecting it if it is avai
 ### Performance
 VR is a *performance hog*. If your frame-rate is super-terrible, try:
 - Turn off "Global Illumination"!
+- Start with "medium" graphics settings in-game
 - Drop your VR render resolution down
 - Use DLSS and set it to "Performance" (for NVIDIA cards)
 - Check you're using the right one out of OpenVR/OpenXR
-- Start with "medium" graphics settings in-game
 ...let me know what works best for your setup!
 
 ## Known Issues
@@ -27,7 +27,6 @@ There are a few issues that have not yet been resolved in the mod. These current
 - Nobelisk throw is more of a dribble
 - Reviving a Pioneer does not work
 - Mouse emulation doesn't work if the game does not have focus
-- Hand-mining does not work if looking directly at the mine node (???)
 
 ## Troubleshooting Mod Setup
 
@@ -97,8 +96,9 @@ The aiming dot target defaults to "Red", albeit a white-hot red. You can change 
 ### I'm getting a double-render problem with things appearing twice
 Are you using an older pre-RTX graphics card, such as a NVIDIA 1080? If so, try launching with the Direct X11 mode
 
-### The game keeps crashing!
+### The game keeps crashing/freezing!
 This could be a number of things - here's some things to check:
+- If you have "Hardware-accelerated GPU scheduling" enabled, try turning it off as it can cause problems with UEVR. This setting is under Windows System -> Display -> Graphics -> Advanced graphics settings.
 - If XR_APILAYER_MBUCCHIA_toolkit mentioned in the error dump, you're using OpenXR Toolkit, which causes this crash due to compatibility issues. Disable OpenXR Toolkit for Satisfactory.
 - If crashes on UEVR inject and you're using a Windows MR headset, try setting `r.ShadowQuality 0` on the console (press `~` to access) before injecting. If this works, you can add this to `%LocalAppData%\FactoryGame\Saved\Config\Windows\engine.ini` under a `[SystemSettings]` heading
 - If you're using Vulkan rendering, try using DirectX12 or DirectX11 instead
