@@ -70,6 +70,9 @@ If the mod is working (message "Ready for UEVR Injection..." shown before inject
 - You are using [version nightly 983 or newer](https://github.com/praydog/UEVR-nightly/releases) of UEVR
 - You imported the correct Satisfactory profile for UEVR, and have not reset the settings
 
+### The controllers move my hands in VR, but none of the buttons work!
+If you have another game controller plugged in or controller emulator software, try unplugging/disabling it, as UEVR may be picking up the wrong controller's button events.
+
 ### The in-game screens move about when I move my right controller!
 This should no longer be an issue now - it's fixed! If you are still seeing this, check you have the correct Satisfactory profile for UEVR
 
