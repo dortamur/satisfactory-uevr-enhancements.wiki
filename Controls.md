@@ -88,43 +88,45 @@ These controls are the defaults, and are used when not in a different mode (buil
 
 These controls are for when you are using the build gun to build, nudge, dismantle or paint.
 
-| Building           |                                                                        |                                                 |
-| ------------------ | ---------------------------------------------------------------------- | ----------------------------------------------- |
-| Right Trigger      | ![press](images/controller-buttons/trigger-right.png)                  | Build item                                      |
-| Right Grip         | ![press](images/controller-buttons/grip-right.png)                     | Cancel build action                             |
-| Right Stick Click  | ![click](images/controller-buttons/joystick-right-pressed.png)         | Sample building                                 |
-| Right Stick Down   | ![down](images/controller-buttons/joystick-right-2d-down.png)          | Rotate/adjust build item (down then left/right) |
-| Right Buttons      | ![A](images/controller-buttons/button-a.png)                           | Cycle build mode                                |
-|                    | ![Hold A](images/controller-buttons/button-a-pressed.png)              | Select build mode radial menu                   |
-|                    | ![B](images/controller-buttons/button-b.png)                           | Cycle build parts                               |
-|                    | ![Hold B](images/controller-buttons/button-b-pressed.png)              | Select build part / material radial menu        |
-| Left Buttons       | ![hold X](images/controller-buttons/button-x-pressed.png)              | Snap to grid/machines / granular rotate (hold)  |
-|                    | ![Y](images/controller-buttons/button-y.png)                           | Hologram lock                                   |
-|                    | ![Hold Y](images/controller-buttons/button-y-pressed.png)              | Rotate/adjust build item radial menu            |
-| &nbsp;             |                                                                        |                                                 |
-| **Nudge Mode**     |                                                                        |                                                 |
-| Right Stick        | ![up/down/left/right](images/controller-buttons/joystick-right-4d.png) | Nudge build part                                |
-| Right Trigger      | ![press](images/controller-buttons/trigger-right.png)                  | Build item                                      |
-| Right Grip         | ![press](images/controller-buttons/grip-right.png)                     | Unlock hologram                                 |
-| Left Buttons       | ![hold X](images/controller-buttons/button-x-pressed.png)              | Nudge in half m increments (hold)               |
-|                    | ![Y](images/controller-buttons/button-y.png)                           | Unlock hologram                                 |
-| Right Buttons      | ![A](images/controller-buttons/button-a.png)                           | Nudge build part down                           |
-|                    | ![B](images/controller-buttons/button-b.png)                           | Nudge build part up                             |
-| &nbsp;             |                                                                        |                                                 |
-| **Dismantle Mode** |                                                                        |                                                 |
-| Right Trigger      | ![hold](images/controller-buttons/trigger-right-pressed.png)           | Dismantle selected item(s) (hold)               |
-| Right Grip         | ![press](images/controller-buttons/grip-right.png)                     | Cancel dismantle                                |
-| Right Buttons      | ![A](images/controller-buttons/button-a.png)                           | Cycle dismantle mode                            |
-| Left Buttons       | ![hold X](images/controller-buttons/button-x.png)                      | Filter                                          |
-|                    | ![Y](images/controller-buttons/button-y.png)                           | Multi-select                                    |
-| &nbsp;             |                                                                        |                                                 |
-| **Paint Mode**     |                                                                        |                                                 |
-| Right Trigger      | ![press](images/controller-buttons/trigger-right.png)                  | Paint material/colour/decal                     |
-| Right Grip         | ![press](images/controller-buttons/grip-right.png)                     | Cancel paint mode                               |
-| Right Buttons      | ![B](images/controller-buttons/button-b.png)                           | Cycle paint material/colour/decal               |
-|                    |                                                                        |                                                 |
-| Left Buttons       | ![hold X](images/controller-buttons/button-x.png)                      | Filter                                          |
-|                    | ![Hold Y](images/controller-buttons/button-y-pressed.png)              | Rotate/adjust build item radial menu            |
+| Building           |                                                                                                                                      |                                                 |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------- |
+| Right Trigger      | ![press](images/controller-buttons/trigger-right.png)                                                                                | Build item                                      |
+| Right Grip         | ![press](images/controller-buttons/grip-right.png)                                                                                   | Cancel build action                             |
+| Right Stick Click  | ![click](images/controller-buttons/joystick-right-pressed.png)                                                                       | Sample building                                 |
+| Right Stick Down   | ![down](images/controller-buttons/joystick-right-2d-down.png)                                                                        | Rotate/adjust build item (down then left/right) |
+| Right Buttons      | ![A](images/controller-buttons/button-a.png)                                                                                         | Cycle build mode                                |
+|                    | ![Hold A](images/controller-buttons/button-a-pressed.png)                                                                            | Select build mode radial menu                   |
+|                    | ![B](images/controller-buttons/button-b.png)                                                                                         | Cycle build parts                               |
+|                    | ![Hold B](images/controller-buttons/button-b-pressed.png)                                                                            | Select build part / material radial menu        |
+| Left Buttons       | ![hold X](images/controller-buttons/button-x-pressed.png)                                                                            | Snap to grid/machines                           |
+|                    | ![hold X](images/controller-buttons/button-x-pressed.png)+ ![left/right](images/controller-buttons/joystick-right-2d-horizontal.png) | Rotate/adjust build item                        |
+|                    | ![Y](images/controller-buttons/button-y.png)                                                                                         | Hologram lock                                   |
+|                    | ![Hold Y](images/controller-buttons/button-y-pressed.png)                                                                            | Rotate/adjust build item radial menu            |
+|                    | ![Hold Y](images/controller-buttons/button-y-pressed.png)+ ![left/right](images/controller-buttons/joystick-right-2d-horizontal.png) | Rotate/adjust build item                        |
+| &nbsp;             |                                                                                                                                      |                                                 |
+| **Nudge Mode**     |                                                                                                                                      |                                                 |
+| Right Stick        | ![up/down/left/right](images/controller-buttons/joystick-right-4d.png)                                                               | Nudge build part                                |
+| Right Trigger      | ![press](images/controller-buttons/trigger-right.png)                                                                                | Build item                                      |
+| Right Grip         | ![press](images/controller-buttons/grip-right.png)                                                                                   | Unlock hologram                                 |
+| Left Buttons       | ![hold X](images/controller-buttons/button-x-pressed.png)                                                                            | Nudge in half m increments (hold)               |
+|                    | ![Y](images/controller-buttons/button-y.png)                                                                                         | Unlock hologram                                 |
+| Right Buttons      | ![A](images/controller-buttons/button-a.png)                                                                                         | Nudge build part down                           |
+|                    | ![B](images/controller-buttons/button-b.png)                                                                                         | Nudge build part up                             |
+| &nbsp;             |                                                                                                                                      |                                                 |
+| **Dismantle Mode** |                                                                                                                                      |                                                 |
+| Right Trigger      | ![hold](images/controller-buttons/trigger-right-pressed.png)                                                                         | Dismantle selected item(s) (hold)               |
+| Right Grip         | ![press](images/controller-buttons/grip-right.png)                                                                                   | Cancel dismantle                                |
+| Right Buttons      | ![A](images/controller-buttons/button-a.png)                                                                                         | Cycle dismantle mode                            |
+| Left Buttons       | ![hold X](images/controller-buttons/button-x.png)                                                                                    | Filter                                          |
+|                    | ![Y](images/controller-buttons/button-y.png)                                                                                         | Multi-select                                    |
+| &nbsp;             |                                                                                                                                      |                                                 |
+| **Paint Mode**     |                                                                                                                                      |                                                 |
+| Right Trigger      | ![press](images/controller-buttons/trigger-right.png)                                                                                | Paint material/colour/decal                     |
+| Right Grip         | ![press](images/controller-buttons/grip-right.png)                                                                                   | Cancel paint mode                               |
+| Right Buttons      | ![B](images/controller-buttons/button-b.png)                                                                                         | Cycle paint material/colour/decal               |
+|                    |                                                                                                                                      |                                                 |
+| Left Buttons       | ![hold X](images/controller-buttons/button-x.png)                                                                                    | Filter                                          |
+|                    | ![Hold Y](images/controller-buttons/button-y-pressed.png)                                                                            | Rotate/adjust build item radial menu            |
 ## Hypertubes
 
 |               |                                                    |                      |
@@ -150,6 +152,30 @@ These controls apply to most vehicles, including drivable vehicles and trains.
 | Right Stick Click | ![click](images/controller-buttons/joystick-right-pressed.png)           | Driving menu/Trains menu |
 | Left Stick Click  | ![click](images/controller-buttons/joystick-left-pressed.png)            | Recenter camera          |
 
+## Photo Mode
+
+These controls are for controlling the photo mode. While in photo mode there are two sub-modes, one with interacting with the control panel, and one for free-form photo capture.
+
+- Settings - A
+- Take Photo - LT
+- Decoupled Camera - Y `IA_PhotoModeDecouple`
+- Focus
+- Hide UI - B `IA_PhotoMode_HideUI`
+- `IA_DetachedCamera_*`
+
+|                       |                                                                   |                                  |
+| --------------------- | ----------------------------------------------------------------- | -------------------------------- |
+| Left/Right Controller |                                                                   | Emulated mouse aiming (settings) |
+| Left Trigger          | ![press](images/controller-buttons/trigger-left.png)              | Select (settings)                |
+| Right Trigger         | ![press](images/controller-buttons/trigger-right.png)             | Select (settings)                |
+|                       | ![press](images/controller-buttons/trigger-right.png)             | Take Photo (photo capture)       |
+| Left Grip             | ![press](images/controller-buttons/grip-left.png)                 |                                  |
+| Right Grip            | ![press](images/controller-buttons/grip-right.png)                | Exit Photo Mode                  |
+| Right Stick           | ![hold](images/controller-buttons/joystick-right-2d-vertical.png) | Scroll up/down                   |
+| Left Buttons          | ![X](images/controller-buttons/button-x.png)                      |                                  |
+|                       | ![Y](images/controller-buttons/button-y.png)                      | Decoupled Camera                 |
+| Right Buttons         | ![A](images/controller-buttons/button-a.png)                      | Toggle Settings                  |
+|                       | ![B](images/controller-buttons/button-b.png)                      | Toggle UI                        |
 ## Default Satisfactory UI
 
 These controls are for interacting with the default Satisfactory "flat-screen" interfaces.

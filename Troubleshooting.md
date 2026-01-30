@@ -99,6 +99,16 @@ The aiming dot target defaults to "Red", albeit a white-hot red. You can change 
 ### I'm getting a double-render problem with things appearing twice
 Are you using an older pre-RTX graphics card, such as a NVIDIA 1080? If so, try launching with the Direct X11 mode
 
+### The game gives a LuaLoader error popup and crashes on UEVR injection!
+ If you get a popup with a UEVR lua error along the lines of: 
+```
+sol: runtime error: caught (...) exception
+stack traceback: 
+   [C]: in field 'activate'
+```
+...edit `%LocalAppData%\FactoryGame\Saved\Config\Windows\engine.ini`  and make sure you do *not* have `gc.MaxObjectsInEditor` and `gc.MaxObjectsInGame` set to a high number (`1000000000` is a popular setting in Satisfactory modding circles). Reduce the number, or remove the setting.
+If you don't have this setting in `engine.ini`, back up the file and delete it, so the game creates a new config with default values.
+
 ### The game keeps crashing/freezing!
 This could be a number of things - here's some things to check:
 - If you have "Hardware-accelerated GPU scheduling" enabled, try turning it off as it can cause problems with UEVR. This setting is under Windows System -> Display -> Graphics -> Advanced graphics settings.
