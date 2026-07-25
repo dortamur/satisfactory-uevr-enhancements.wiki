@@ -4,11 +4,11 @@
 
 **Note: UEVR Enhancements v1.2.0 for Satisfactory 1.2 currently requires a UEVR patch!**
 
-**This mod does not enable VR by itself!** 
+**This mod does not enable VR by itself!**
 You will also need:
-- UEVR Injector Tool version [nightly 1133 or newer](https://github.com/praydog/UEVR-nightly/releases) 
-- UEVR Injector Tool [Satisfactory Patch](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/UEVR-Satisfactory-1.2-fix.zip)
-  - The Satisfactory profile for UEVR depending on where you bought Satisfactory:
+- UEVR Injector Tool version [nightly 1133 or newer](https://github.com/praydog/UEVR-nightly/releases)
+- UEVR Injector Tool [Satisfactory Patch](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/UEVR-Satisfactory-fix.zip)
+- The Satisfactory profile for UEVR depending on where you bought Satisfactory:
 	- [UEVR Profile for Steam Satisfactory](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGameSteam-Win64-Shipping.zip)
 	- [UEVR Profile for Epic Store Satisfactory](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/FactoryGameEGS-Win64-Shipping.zip)
 
@@ -34,8 +34,8 @@ You can also [pop by my twitch channel](https://www.twitch.tv/dortamur) to see t
 
 If you're interested in purchasing a Quest VR headset, using my [referral link](https://www.meta.com/referrals/link/Dortamur) supports me and gives you store credit!
 
-If you'd like to help out with development, the mod source is available on [github](https://github.com/dortamur/satisfactory-uevr-enhancements). 
-If you'd like to help with testing updates before they are released, join the [#sf-join](https://discord.com/channels/747967102895390741/1247534737585864745) channel on the  [Flat2VR Community](https://flat2vr.com/). 
+If you'd like to help out with development, the mod source is available on [github](https://github.com/dortamur/satisfactory-uevr-enhancements).
+If you'd like to help with testing updates before they are released, join the [#sf-join](https://discord.com/channels/747967102895390741/1247534737585864745) channel on the  [Flat2VR Community](https://flat2vr.com/).
 
 You can contact me on Discord on the [Satisfactory Modding server](https://discord.gg/xkVJ73E) or [Flat2VR Community](https://flat2vr.com/), or catch me [live on twitch](https://www.twitch.tv/dortamur) !
 
