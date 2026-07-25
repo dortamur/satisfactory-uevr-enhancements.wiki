@@ -1,4 +1,4 @@
-_NOTE: The performance stats shown below are from Update 8. Now that 1.0 is out, performance should be a bit better. Please test with 1.0 and send me your stats so we can update this page with current information!_
+_NOTE: The performance stats shown below are from Update 8. Now that 1.2 is out, performance should be a bit better. Please test with 1.2 and send me your stats so we can update this page with current information!_
 
 This is a summary of reported performance of using UEVR with Satisfactory and the UEVR Enhancements mod.
 
@@ -24,6 +24,7 @@ Global Illumination is *off* unless mentioned in the Notes. Render resolution is
 
 ## Game Engine Settings
 
+_NOTE: The game engine settings shown below are from Update 8 and most likely will need changing._
 Submitted by tester **xmccaryx**, adding these settings to your Satisfactory config should give clearer visuals and better performance. Feel free to turn back on effects you personally like (although this may affect FPS).
 - Find your Satisfactory settings under Local App Data: `%LocalAppData%\FactoryGame\Saved\Config\Windows`
 - Make a backup copy of the file `engine.ini`
