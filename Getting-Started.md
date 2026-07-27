@@ -6,11 +6,16 @@ See the [Controls](Controls.md) for tips on buttons, stick and gestures for usin
 
 ## First Time Installation and Setup
 
-If you prefer, there is now a [Video Setup Guide](https://www.youtube.com/watch?v=Hxy5kKsCVNw) to installing the mod.
-<a href="https://www.youtube.com/watch?v=Hxy5kKsCVNw"><img align="right" width="240" height="180" alt="Video Setup Guide" src="https://img.youtube.com/vi/Hxy5kKsCVNw/0.jpg"/></a>
-**Note: This is an older guide and does not include downloading and installing the required extra UEVR patch!**
+[UEVR Easy Injector](https://uevrdeluxe.org/) has now been updated to support the custom Satisfactory UEVR, so it should make installation of all the dependencies easier!
 
-Otherwise follow the steps below:
+**Setup Instructions for 1.2.0 using UEVR Easy Injector:**
+- Download and install the [Satisfactory Mod Manager](https://ficsit.app/) app
+- Go to the [UEVR Enhancements mod page](https://ficsit.app/mod/UEVREnhancements) and select "**↓ Install**" latest version from the right of the page. This should open Satisfactory Mod Manager, install this mod, along with its dependencies.
+- Download and install the latest [UEVR Easy Injector](https://uevrdeluxe.org/) (version 3.3.0 or newer)
+- Run UEVR Easy Injector and select "Update UEVR Backends" from the home screen and update the "Dortamur" back-end (or just pick "All")
+- Select "Satisfactory" from the games list, select "Search profile online", and select either the Steam or Epic version as appropriate and Install it
+
+**Setup Instructions for 1.2.0 manual UEVR Tools setup:**
 - Download and install the [Satisfactory Mod Manager](https://ficsit.app/) app
 - Go to the [UEVR Enhancements mod page](https://ficsit.app/mod/UEVREnhancements) and select "**↓ Install**" latest version from the right of the page. This should open Satisfactory Mod Manager, install this mod, along with its dependencies.
 - Download [nightly 1133 or newer](https://github.com/praydog/UEVR-nightly/releases) of the Unreal Engine Virtual Reality (UEVR) Tool - this is _required_ and the mod will not work without it!
@@ -23,12 +28,16 @@ Otherwise follow the steps below:
 - Check the [[Troubleshooting]] page if you're having problems with the setup, and for other recommended settings for UEVR and Satisfactory
 - Now you're ready to go!
 
-## Starting Satisfactory with UEVR
+## Starting Satisfactory VR
 
 - Run Satisfactory, and load into your saved game (or start a new game). You should see "Ready for UEVR Injection..." up the top-left if the mod is installed correctly.
 - Make sure your VR headset is connected and ready
-- Run the UEVR tool, select `FactoryGameSteam-Win64-Shipping` or `FactoryGameEGS-Win64-Shipping` from the Inject menu, and inject into the game
-- Note: You can now Inject while still in the main menu, but if you have issues with games crashing on loading, it is recommended to inject after loading your save game.
+- For UEVR Easy Injector:
+  - Select "Satisfactory" and select "Inject into running game"!
+- For the UEVR Tools:
+  - Select `FactoryGameSteam-Win64-Shipping` or `FactoryGameEGS-Win64-Shipping` from the Inject menu, and inject into the game
+- The first time you start in VR mode after each mod update, a popup will appear after a few seconds and tell you whether you are running the right UEVR and Profile version.
+- Note: You can Inject while still in the main menu, but if you have issues with games crashing on loading, it is recommended to inject after loading your save game.
 
 ## Performance and Setup Tips
 
