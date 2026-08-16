@@ -67,6 +67,7 @@ These controls are the defaults, and are used when not in a different mode (buil
 | Right Trigger                        | ![press](images/controller-buttons/trigger-right.png)                     | Use equipment                                                                             |
 | Right Grip                           | ![press](images/controller-buttons/grip-right.png)                        | Interact                                                                                  |
 | Right Stick Click                    | ![click](images/controller-buttons/joystick-right-pressed.png)            | Sample building                                                                           |
+| Right Stick Click and Hold           | ![click](images/controller-buttons/joystick-right-pressed.png)            | Copy Settings mode                                                                            |
 | Right Buttons                        | ![A](images/controller-buttons/button-a.png)                              | Open build menu                                                                           |
 |                                      | ![Hold A](images/controller-buttons/button-a-pressed.png)                 | Quick build radial menu                                                                   |
 |                                      | ![B](images/controller-buttons/button-b.png)                              | Cycle through equipment                                                                   |
@@ -93,6 +94,7 @@ These controls are for when you are using the build gun to build, nudge, dismant
 | Right Trigger      | ![press](images/controller-buttons/trigger-right.png)                                                                                | Build item                                           |
 | Right Grip         | ![press](images/controller-buttons/grip-right.png)                                                                                   | Cancel build action                                  |
 | Right Stick Click  | ![click](images/controller-buttons/joystick-right-pressed.png)                                                                       | Sample building                                      |
+| Right Stick Click and Hold           | ![click](images/controller-buttons/joystick-right-pressed.png)            | Copy Settings mode                                                                            |
 | Right Stick Down   | ![down](images/controller-buttons/joystick-right-2d-down.png)                                                                        | Rotate/adjust build item (down then left/right)      |
 | Right Buttons      | ![A](images/controller-buttons/button-a.png)                                                                                         | Cycle build mode                                     |
 |                    | ![Hold A](images/controller-buttons/button-a-pressed.png)                                                                            | Select build mode radial menu                        |
@@ -129,6 +131,12 @@ These controls are for when you are using the build gun to build, nudge, dismant
 |                    |                                                                                                                                      |                                                      |
 | Left Buttons       | ![hold X](images/controller-buttons/button-x.png)                                                                                    | Filter                                               |
 |                    | ![Hold Y](images/controller-buttons/button-y-pressed.png)                                                                            | Rotate/adjust build item radial menu                 |
+| &nbsp;             |                                                                                                                                      |                                                      |
+| **Copy Settings Mode**     |                                                                                                                              |                                                      |
+| Right Trigger      | ![press](images/controller-buttons/trigger-right.png)                                                                                | Paste settings                                       |
+| Right Grip         | ![press](images/controller-buttons/grip-right.png)                                                                                   | Cancel copy settings mode                            |
+| Right Buttons      | ![A](images/controller-buttons/button-a.png)                                                                                         | Copy settings                                        |
+|                    | ![B](images/controller-buttons/button-b.png)                                                                                         | Paste settings                                       |
 
 ## Hypertubes
 
