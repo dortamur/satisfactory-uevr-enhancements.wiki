@@ -45,11 +45,11 @@ If the mod is not working, please follow these steps to verify you have correctl
 - [ ] Load a Satisfactory Save Game and verify that the "Ready for UEVR injection..." message is shown at the top-left (note: this may not show if you have disabled it in the mod settings)
   <br/><img src="images/troubleshoot-ready-for-injection.png"/><br/>
 - [ ] Switch to the UEVR Tool and Inject into  `FactoryGameSteam-Win64-Shipping`/`FactoryGameEGS-Win64-Shipping`. Click both left and right sticks in at the same time to open the UEVR configuration. Check that:
-	- The UEVR version is version nightly 1133 or newer
+	- The UEVR version is version nightly 1140 or newer
 	- The menu includes a "LuaLoader" section
 	- The Lua config shows "UEVREnhancements.lua" as a Known Script that is enabled
   <br/><img src="images/troubleshoot-uevr-script-loading.png"/><br/>
-  If this is not the case, redownload and install UEVR [nightly 1133 or newer](https://github.com/praydog/UEVR-nightly/releases), and import the UEVR profile as detailed on the [Getting Started](Getting-Started) page
+  If this is not the case, redownload and install UEVR [nightly 1140 or newer](https://github.com/praydog/UEVR-nightly/releases), and import the UEVR profile as detailed on the [Getting Started](Getting-Started) page
 
 If you have any other issues, continue on to the next section...
 
@@ -67,7 +67,7 @@ This could be a number of things - here's some things to check:
 - If you're using Vulkan rendering, try using DirectX12 or DirectX11 instead
 
 ### I'm getting a double-render problem with things appearing twice
-If you are seeing double of your hands, equipment, HUD and UI (things that are close to you), then you most likely have not correctly installed the [Satisfactory 1.2 Fix for UEVR](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/UEVR-Satisfactory-fix.zip).
+If you are seeing double of your hands, equipment, HUD and UI (things that are close to you), then you may not be running a new enough version of Praydog's UEVR (the [Satisfactory 1.2 Fix for UEVR](https://github.com/dortamur/satisfactory-uevr-enhancements/raw/master/UEVR/UEVR-Satisfactory-fix.zip) also still works).
 A similar issue can also be caused by older pre-RTX graphics card, such as a NVIDIA 1080? If so, try launching with the Direct X11 mode.
 
 ### One eye is black and/or there's lots of flickering!
@@ -81,11 +81,12 @@ Well, yes - it's the "Unreal Engine Virtual Reality Tool". There's a lot of info
 
 ### Ok, I'm in VR but the controllers don't work!
 If the mod is working (message "Ready for UEVR Injection..." shown before injecting UEVR), but controls aren't working, check that:
-- You are using [nightly 1133 or newer](https://github.com/praydog/UEVR-nightly/releases) of UEVR
+- You are using [nightly 1140 or newer](https://github.com/praydog/UEVR-nightly/releases) of UEVR
 - You imported the correct Satisfactory profile for UEVR, and have not reset the settings
 
 ### The controllers move my hands in VR, but none of the buttons work!
-If you have another game controller plugged in or controller emulator software, try unplugging/disabling it, as UEVR may be picking up the wrong controller's button events.
+If you have another game controller plugged in or controller emulator software, try unplugging/disabling it, as UEVR may be picking up the wrong controller's button events.<br/>
+*Update: This should now be resolved, and it will use the first controller you press a button on if you have multiple controllers connected*
 
 ### The in-game screens move about when I move my right controller!
 This should no longer be an issue now - it's fixed! If you are still seeing this, check you have the correct Satisfactory profile for UEVR
